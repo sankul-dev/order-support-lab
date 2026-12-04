@@ -1,0 +1,33 @@
+groups:
+  - name: order-service
+    rules:
+      - alert: OrderServiceDown
+        expr: up{job="order-backend"} == 0
+        for: 1m
+        labels:
+          severity: P1
+        annotations:
+          summary: "Order service is not reachable"
+          runbook: "support/runbooks/RB-01-service-down.md"
+
+      - alert: HighServerErrorRate
+        expr: |
+          100 * sum(rate(http_server_requests_seconds_count{uri=~"/api.*", status=~"5.."}[5m]))
+            / clamp_min(sum(rate(http_server_requests_seconds_count{uri=~"/api.*"}[5m])), 0.001) > 5
+        for: 2m
+        labels:
+          severity: P2
+        annotations:
+          summary: "More than 5% of API calls fail with 5xx"
+          runbook: "support/runbooks/RB-05-http-500-errors.md"
+
+      - alert: SlowApiResponses
+        expr: |
+          histogram_quantile(0.95,
+            sum by (le) (rate(http_server_requests_seconds_bucket{uri=~"/api.*"}[5m]))) > 2
+        for: 5m
+        labels:
+          severity: P3
+        annotations:
+          summary: "95% of API calls are slower than 2 seconds"
+          runbook: "support/runbooks/RB-02-slow-response.md"
