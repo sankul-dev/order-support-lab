@@ -1,0 +1,900 @@
+2026-11-24 08:55:00.000 INFO  [-] OrderServiceApplication - Started OrderServiceApplication in 6.412 seconds (process running for 7.105)
+2026-11-24 09:00:40.011 INFO  [6913fe40] http - http_request method=GET path=/api/orders status=200 duration_ms=11 user=support
+2026-11-24 09:01:04.011 INFO  [e670df5b] http - http_request method=GET path=/api/orders status=200 duration_ms=11 user=support
+2026-11-24 09:01:56.035 INFO  [59e03efa] http - http_request method=GET path=/api/orders status=200 duration_ms=35 user=support
+2026-11-24 09:02:42.043 INFO  [646c3767] http - http_request method=GET path=/api/orders status=200 duration_ms=43 user=support
+2026-11-24 09:03:29.232 INFO  [12e9a0e6] orders - payment_success order_id=188 amount=450.00
+2026-11-24 09:03:29.234 INFO  [12e9a0e6] http - http_request method=POST path=/api/orders/188/pay status=200 duration_ms=234 user=support
+2026-11-24 09:04:29.004 WARN  [b6337ee0] errors - api_error code=ORDER_NOT_FOUND message="Order 1002 does not exist"
+2026-11-24 09:04:29.006 WARN  [b6337ee0] http - http_request method=GET path=/api/orders/1002 status=404 duration_ms=6 user=support
+2026-11-24 09:05:03.009 INFO  [eb8e5dbe] http - http_request method=GET path=/api/orders/35 status=200 duration_ms=9 user=support
+2026-11-24 09:05:57.010 INFO  [17e6f2f0] http - http_request method=GET path=/api/orders/144 status=200 duration_ms=10 user=support
+2026-11-24 09:06:23.043 INFO  [c8d40fb1] http - http_request method=GET path=/api/orders status=200 duration_ms=43 user=support
+2026-11-24 09:07:28.026 INFO  [46382f47] http - http_request method=GET path=/api/orders/159 status=200 duration_ms=26 user=support
+2026-11-24 09:08:22.350 INFO  [8a00eb68] orders - payment_success order_id=199 amount=450.00
+2026-11-24 09:08:22.352 INFO  [8a00eb68] http - http_request method=POST path=/api/orders/199/pay status=200 duration_ms=352 user=priya
+2026-11-24 09:09:05.019 INFO  [641b937b] http - http_request method=GET path=/api/orders status=200 duration_ms=19 user=priya
+2026-11-24 09:10:09.027 INFO  [40c19b4d] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=support
+2026-11-24 09:11:02.265 INFO  [ad13ea33] orders - payment_success order_id=199 amount=450.00
+2026-11-24 09:11:02.267 INFO  [ad13ea33] http - http_request method=POST path=/api/orders/199/pay status=200 duration_ms=267 user=priya
+2026-11-24 09:12:00.034 INFO  [7a763259] http - http_request method=GET path=/api/orders status=200 duration_ms=34 user=support
+2026-11-24 09:12:30.039 INFO  [b6ac02a8] http - http_request method=GET path=/api/orders status=200 duration_ms=39 user=priya
+2026-11-24 09:13:40.030 INFO  [2553acdf] http - http_request method=GET path=/api/orders status=200 duration_ms=30 user=priya
+2026-11-24 09:14:38.007 INFO  [27fa72ee] http - http_request method=GET path=/api/orders/117 status=200 duration_ms=7 user=priya
+2026-11-24 09:15:15.002 WARN  [96c26a65] errors - api_error code=VALIDATION_FAILED message="customerName, product, quantity (>=1) and amount (>0) are required"
+2026-11-24 09:15:15.004 WARN  [96c26a65] http - http_request method=POST path=/api/orders status=400 duration_ms=4 user=priya
+2026-11-24 09:16:19.025 INFO  [6b0a4f1b] orders - order_created id=202 amount=7200.00 product="Pressure Sensor PS-200"
+2026-11-24 09:16:19.027 INFO  [6b0a4f1b] http - http_request method=POST path=/api/orders status=201 duration_ms=27 user=priya
+2026-11-24 09:17:21.037 INFO  [7d9d8ab3] http - http_request method=GET path=/api/orders status=200 duration_ms=37 user=priya
+2026-11-24 09:18:03.004 WARN  [9a42020a] errors - api_error code=ORDER_NOT_FOUND message="Order 1027 does not exist"
+2026-11-24 09:18:03.006 WARN  [9a42020a] http - http_request method=GET path=/api/orders/1027 status=404 duration_ms=6 user=support
+2026-11-24 09:19:12.023 INFO  [331f93f8] http - http_request method=GET path=/api/orders status=200 duration_ms=23 user=priya
+2026-11-24 09:19:57.000 INFO  [0f1cf5c7] auth - login_success user=priya
+2026-11-24 09:19:57.035 INFO  [0f1cf5c7] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 09:20:48.033 INFO  [64153bfa] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=support
+2026-11-24 09:21:43.260 INFO  [ec17983f] orders - payment_success order_id=200 amount=450.00
+2026-11-24 09:21:43.262 INFO  [ec17983f] http - http_request method=POST path=/api/orders/200/pay status=200 duration_ms=262 user=priya
+2026-11-24 09:24:20.022 INFO  [be23ffc8] http - http_request method=GET path=/api/orders status=200 duration_ms=22 user=support
+2026-11-24 09:25:22.045 INFO  [75850454] http - http_request method=GET path=/api/orders status=200 duration_ms=45 user=support
+2026-11-24 09:25:53.017 INFO  [b372f640] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=priya
+2026-11-24 09:26:39.027 INFO  [d5a569a0] http - http_request method=GET path=/api/orders/82 status=200 duration_ms=27 user=priya
+2026-11-24 09:27:31.026 INFO  [c88bbc41] http - http_request method=GET path=/api/orders/200 status=200 duration_ms=26 user=support
+2026-11-24 09:28:26.033 INFO  [5a167eff] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=priya
+2026-11-24 09:28:52.019 INFO  [39b50c11] orders - order_created id=203 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 09:28:52.021 INFO  [39b50c11] http - http_request method=POST path=/api/orders status=201 duration_ms=21 user=priya
+2026-11-24 09:29:40.046 INFO  [d031bd05] http - http_request method=GET path=/api/orders status=200 duration_ms=46 user=support
+2026-11-24 09:30:03.017 INFO  [eb6c423c] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=support
+2026-11-24 09:30:57.000 INFO  [94f8c7de] auth - login_success user=support
+2026-11-24 09:30:57.035 INFO  [94f8c7de] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 09:31:56.021 INFO  [e65bc7b2] http - http_request method=GET path=/api/orders status=200 duration_ms=21 user=support
+2026-11-24 09:32:55.024 INFO  [e26c8a02] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 09:33:37.019 INFO  [92ae05a4] http - http_request method=GET path=/api/orders/30 status=200 duration_ms=19 user=priya
+2026-11-24 09:34:27.017 INFO  [32731b79] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=priya
+2026-11-24 09:34:53.018 INFO  [0b1c70ab] orders - order_created id=204 amount=7200.00 product="Pressure Sensor PS-200"
+2026-11-24 09:34:53.020 INFO  [0b1c70ab] http - http_request method=POST path=/api/orders status=201 duration_ms=20 user=priya
+2026-11-24 09:35:46.041 INFO  [4e127e97] http - http_request method=GET path=/api/orders status=200 duration_ms=41 user=support
+2026-11-24 09:36:29.022 INFO  [51ecb701] orders - order_created id=205 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 09:36:29.024 INFO  [51ecb701] http - http_request method=POST path=/api/orders status=201 duration_ms=24 user=support
+2026-11-24 09:37:30.042 INFO  [2353121c] orders - order_created id=206 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 09:37:30.044 INFO  [2353121c] http - http_request method=POST path=/api/orders status=201 duration_ms=44 user=support
+2026-11-24 09:38:00.232 INFO  [dc54d4dd] orders - payment_success order_id=201 amount=450.00
+2026-11-24 09:38:00.234 INFO  [dc54d4dd] http - http_request method=POST path=/api/orders/201/pay status=200 duration_ms=234 user=priya
+2026-11-24 09:38:59.234 INFO  [ba60d712] orders - payment_success order_id=203 amount=450.00
+2026-11-24 09:38:59.236 INFO  [ba60d712] http - http_request method=POST path=/api/orders/203/pay status=200 duration_ms=236 user=support
+2026-11-24 09:39:31.009 INFO  [d1d4bcb7] http - http_request method=GET path=/api/orders status=200 duration_ms=9 user=priya
+2026-11-24 09:39:52.016 INFO  [78a94542] http - http_request method=GET path=/api/orders/50 status=200 duration_ms=16 user=priya
+2026-11-24 09:41:23.022 INFO  [6ce9c470] http - http_request method=GET path=/api/orders status=200 duration_ms=22 user=support
+2026-11-24 09:42:13.038 INFO  [b618c04a] http - http_request method=GET path=/api/orders status=200 duration_ms=38 user=support
+2026-11-24 09:43:12.025 INFO  [1608f4f1] http - http_request method=GET path=/api/orders/168 status=200 duration_ms=25 user=support
+2026-11-24 09:43:37.000 INFO  [29bca7bc] auth - login_success user=support
+2026-11-24 09:43:37.035 INFO  [29bca7bc] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 09:44:47.025 INFO  [8872a3c8] http - http_request method=GET path=/api/orders/46 status=200 duration_ms=25 user=support
+2026-11-24 09:45:28.355 INFO  [951441d4] orders - payment_success order_id=203 amount=450.00
+2026-11-24 09:45:28.357 INFO  [951441d4] http - http_request method=POST path=/api/orders/203/pay status=200 duration_ms=357 user=support
+2026-11-24 09:46:13.013 INFO  [e0d285fd] orders - order_created id=207 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 09:46:13.015 INFO  [e0d285fd] http - http_request method=POST path=/api/orders status=201 duration_ms=15 user=support
+2026-11-24 09:46:42.360 INFO  [ec36dde8] orders - payment_success order_id=196 amount=450.00
+2026-11-24 09:46:42.362 INFO  [ec36dde8] http - http_request method=POST path=/api/orders/196/pay status=200 duration_ms=362 user=priya
+2026-11-24 09:47:44.043 INFO  [9b4aeab5] http - http_request method=GET path=/api/orders status=200 duration_ms=43 user=priya
+2026-11-24 09:48:12.054 INFO  [6c4bc61f] http - http_request method=GET path=/api/orders status=200 duration_ms=54 user=support
+2026-11-24 09:49:13.011 INFO  [d87fc12c] http - http_request method=GET path=/api/orders/36 status=200 duration_ms=11 user=support
+2026-11-24 09:49:46.026 INFO  [ba5d5aa4] http - http_request method=GET path=/api/orders status=200 duration_ms=26 user=support
+2026-11-24 09:50:38.250 INFO  [b7d37910] orders - payment_success order_id=202 amount=450.00
+2026-11-24 09:50:38.252 INFO  [b7d37910] http - http_request method=POST path=/api/orders/202/pay status=200 duration_ms=252 user=support
+2026-11-24 09:51:32.299 INFO  [81f660b1] orders - payment_success order_id=193 amount=450.00
+2026-11-24 09:51:32.301 INFO  [81f660b1] http - http_request method=POST path=/api/orders/193/pay status=200 duration_ms=301 user=priya
+2026-11-24 09:52:21.390 INFO  [745d3ed7] orders - payment_success order_id=196 amount=450.00
+2026-11-24 09:52:21.392 INFO  [745d3ed7] http - http_request method=POST path=/api/orders/196/pay status=200 duration_ms=392 user=priya
+2026-11-24 09:52:50.120 INFO  [cffc705d] orders - payment_success order_id=197 amount=450.00
+2026-11-24 09:52:50.122 INFO  [cffc705d] http - http_request method=POST path=/api/orders/197/pay status=200 duration_ms=122 user=support
+2026-11-24 09:53:59.038 INFO  [0fe6ba71] http - http_request method=GET path=/api/orders status=200 duration_ms=38 user=support
+2026-11-24 09:54:58.021 INFO  [16271ab0] http - http_request method=GET path=/api/orders/84 status=200 duration_ms=21 user=support
+2026-11-24 09:55:53.147 INFO  [53ceddf3] orders - payment_success order_id=195 amount=450.00
+2026-11-24 09:55:53.149 INFO  [53ceddf3] http - http_request method=POST path=/api/orders/195/pay status=200 duration_ms=149 user=priya
+2026-11-24 09:56:28.057 INFO  [cfb7778c] http - http_request method=GET path=/api/orders status=200 duration_ms=57 user=support
+2026-11-24 09:56:54.007 INFO  [75120761] http - http_request method=GET path=/api/orders/195 status=200 duration_ms=7 user=priya
+2026-11-24 09:57:42.011 INFO  [bfbec81a] http - http_request method=GET path=/api/orders/130 status=200 duration_ms=11 user=priya
+2026-11-24 09:58:46.021 INFO  [97d61270] http - http_request method=GET path=/api/orders/137 status=200 duration_ms=21 user=priya
+2026-11-24 09:59:21.000 INFO  [f6cfe71c] auth - login_success user=priya
+2026-11-24 09:59:21.035 INFO  [f6cfe71c] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 09:59:53.015 INFO  [d3312dd1] http - http_request method=GET path=/api/orders status=200 duration_ms=15 user=priya
+2026-11-24 10:00:38.050 INFO  [47befaeb] http - http_request method=GET path=/api/orders status=200 duration_ms=50 user=priya
+2026-11-24 10:01:13.050 INFO  [aeb6e801] http - http_request method=GET path=/api/orders status=200 duration_ms=50 user=priya
+2026-11-24 10:01:52.305 INFO  [e00caea6] orders - payment_success order_id=196 amount=450.00
+2026-11-24 10:01:52.307 INFO  [e00caea6] http - http_request method=POST path=/api/orders/196/pay status=200 duration_ms=307 user=support
+2026-11-24 10:02:21.230 INFO  [84d79c36] orders - payment_success order_id=206 amount=450.00
+2026-11-24 10:02:21.232 INFO  [84d79c36] http - http_request method=POST path=/api/orders/206/pay status=200 duration_ms=232 user=priya
+2026-11-24 10:03:28.039 INFO  [dc2d3f49] http - http_request method=GET path=/api/orders status=200 duration_ms=39 user=support
+2026-11-24 10:03:58.035 INFO  [7622dd34] http - http_request method=GET path=/api/orders status=200 duration_ms=35 user=support
+2026-11-24 10:04:50.020 INFO  [59164567] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=priya
+2026-11-24 10:05:32.031 INFO  [9934ab5a] http - http_request method=GET path=/api/orders status=200 duration_ms=31 user=priya
+2026-11-24 10:05:53.017 INFO  [c300e8f4] http - http_request method=GET path=/api/orders/113 status=200 duration_ms=17 user=priya
+2026-11-24 10:06:34.030 INFO  [ba7c6b05] http - http_request method=GET path=/api/orders/17 status=200 duration_ms=30 user=priya
+2026-11-24 10:07:08.025 INFO  [34e432e2] http - http_request method=GET path=/api/orders status=200 duration_ms=25 user=support
+2026-11-24 10:07:30.016 INFO  [61dd3e50] http - http_request method=GET path=/api/orders status=200 duration_ms=16 user=support
+2026-11-24 10:08:17.042 INFO  [598da396] http - http_request method=GET path=/api/orders status=200 duration_ms=42 user=priya
+2026-11-24 10:09:09.038 INFO  [39d722c5] orders - order_created id=208 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 10:09:09.040 INFO  [39d722c5] http - http_request method=POST path=/api/orders status=201 duration_ms=40 user=priya
+2026-11-24 10:10:13.012 INFO  [79781b18] http - http_request method=GET path=/api/orders status=200 duration_ms=12 user=support
+2026-11-24 10:10:50.040 INFO  [277db286] orders - order_created id=209 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 10:10:50.042 INFO  [277db286] http - http_request method=POST path=/api/orders status=201 duration_ms=42 user=support
+2026-11-24 10:11:24.015 INFO  [f73179b2] http - http_request method=GET path=/api/orders status=200 duration_ms=15 user=support
+2026-11-24 10:12:16.619 WARN  [5aa9c62a] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:12:16.621 WARN  [5aa9c62a] http - http_request method=GET path=/api/orders status=200 duration_ms=3621 user=support
+2026-11-24 10:12:59.020 INFO  [f505621c] orders - order_created id=210 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 10:12:59.022 INFO  [f505621c] http - http_request method=POST path=/api/orders status=201 duration_ms=22 user=priya
+2026-11-24 10:13:29.524 WARN  [d19db993] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:13:29.526 WARN  [d19db993] http - http_request method=GET path=/api/orders status=200 duration_ms=3526 user=support
+2026-11-24 10:13:58.029 INFO  [4ee1bac2] orders - order_created id=211 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 10:13:58.031 INFO  [4ee1bac2] http - http_request method=POST path=/api/orders status=201 duration_ms=31 user=priya
+2026-11-24 10:15:04.683 WARN  [d92b79e9] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:15:04.685 WARN  [d92b79e9] http - http_request method=GET path=/api/orders status=200 duration_ms=3685 user=support
+2026-11-24 10:15:25.482 WARN  [b5e25a8d] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:15:25.484 WARN  [b5e25a8d] http - http_request method=GET path=/api/orders status=200 duration_ms=3484 user=priya
+2026-11-24 10:16:28.008 INFO  [6adb91d4] http - http_request method=GET path=/api/orders/63 status=200 duration_ms=8 user=support
+2026-11-24 10:17:30.022 INFO  [472abcb6] orders - order_created id=212 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 10:17:30.024 INFO  [472abcb6] http - http_request method=POST path=/api/orders status=201 duration_ms=24 user=priya
+2026-11-24 10:19:15.325 INFO  [32f955a3] orders - payment_success order_id=201 amount=450.00
+2026-11-24 10:19:15.327 INFO  [32f955a3] http - http_request method=POST path=/api/orders/201/pay status=200 duration_ms=327 user=support
+2026-11-24 10:19:57.154 INFO  [95facf83] orders - payment_success order_id=197 amount=450.00
+2026-11-24 10:19:57.156 INFO  [95facf83] http - http_request method=POST path=/api/orders/197/pay status=200 duration_ms=156 user=support
+2026-11-24 10:21:00.492 WARN  [e36d435f] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:21:00.494 WARN  [e36d435f] http - http_request method=GET path=/api/orders status=200 duration_ms=3494 user=priya
+2026-11-24 10:21:22.242 INFO  [d31afa0f] orders - payment_success order_id=206 amount=450.00
+2026-11-24 10:21:22.244 INFO  [d31afa0f] http - http_request method=POST path=/api/orders/206/pay status=200 duration_ms=244 user=priya
+2026-11-24 10:22:29.525 WARN  [0a516ab2] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:22:29.527 WARN  [0a516ab2] http - http_request method=GET path=/api/orders status=200 duration_ms=3527 user=priya
+2026-11-24 10:22:59.545 WARN  [c3918c92] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:22:59.547 WARN  [c3918c92] http - http_request method=GET path=/api/orders status=200 duration_ms=3547 user=priya
+2026-11-24 10:24:37.703 WARN  [17fc9379] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:24:37.705 WARN  [17fc9379] http - http_request method=GET path=/api/orders status=200 duration_ms=3705 user=priya
+2026-11-24 10:25:16.478 WARN  [3c20afac] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:25:16.480 WARN  [3c20afac] http - http_request method=GET path=/api/orders status=200 duration_ms=3480 user=support
+2026-11-24 10:25:57.549 WARN  [1aaa4fa9] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:25:57.551 WARN  [1aaa4fa9] http - http_request method=GET path=/api/orders status=200 duration_ms=3551 user=priya
+2026-11-24 10:26:49.676 WARN  [690571fd] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:26:49.678 WARN  [690571fd] http - http_request method=GET path=/api/orders status=200 duration_ms=3678 user=support
+2026-11-24 10:27:09.500 WARN  [be7b659f] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:27:09.502 WARN  [be7b659f] http - http_request method=GET path=/api/orders status=200 duration_ms=3502 user=support
+2026-11-24 10:27:35.004 WARN  [8cec1b83] errors - api_error code=ORDER_NOT_FOUND message="Order 1001 does not exist"
+2026-11-24 10:27:35.006 WARN  [8cec1b83] http - http_request method=GET path=/api/orders/1001 status=404 duration_ms=6 user=priya
+2026-11-24 10:28:17.613 WARN  [e42e95a0] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:28:17.615 WARN  [e42e95a0] http - http_request method=GET path=/api/orders status=200 duration_ms=3615 user=support
+2026-11-24 10:29:22.036 INFO  [e1821725] orders - order_created id=213 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 10:29:22.038 INFO  [e1821725] http - http_request method=POST path=/api/orders status=201 duration_ms=38 user=support
+2026-11-24 10:30:16.636 WARN  [1cd5c917] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:30:16.638 WARN  [1cd5c917] http - http_request method=GET path=/api/orders status=200 duration_ms=3638 user=support
+2026-11-24 10:31:17.691 WARN  [ffcef591] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:31:17.693 WARN  [ffcef591] http - http_request method=GET path=/api/orders status=200 duration_ms=3693 user=support
+2026-11-24 10:32:19.037 INFO  [5e835980] orders - order_created id=214 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 10:32:19.039 INFO  [5e835980] http - http_request method=POST path=/api/orders status=201 duration_ms=39 user=priya
+2026-11-24 10:33:11.161 INFO  [a046a589] orders - payment_success order_id=206 amount=450.00
+2026-11-24 10:33:11.163 INFO  [a046a589] http - http_request method=POST path=/api/orders/206/pay status=200 duration_ms=163 user=support
+2026-11-24 10:33:35.570 WARN  [b15bc936] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:33:35.572 WARN  [b15bc936] http - http_request method=GET path=/api/orders status=200 duration_ms=3572 user=support
+2026-11-24 10:33:58.127 INFO  [0db7edfe] orders - payment_success order_id=200 amount=450.00
+2026-11-24 10:33:58.129 INFO  [0db7edfe] http - http_request method=POST path=/api/orders/200/pay status=200 duration_ms=129 user=priya
+2026-11-24 10:34:58.007 INFO  [e5e6eba8] http - http_request method=GET path=/api/orders/1 status=200 duration_ms=7 user=support
+2026-11-24 10:36:05.028 INFO  [70d574aa] orders - order_created id=215 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 10:36:05.030 INFO  [70d574aa] http - http_request method=POST path=/api/orders status=201 duration_ms=30 user=support
+2026-11-24 10:36:41.223 INFO  [6ed31fa8] orders - payment_success order_id=207 amount=450.00
+2026-11-24 10:36:41.225 INFO  [6ed31fa8] http - http_request method=POST path=/api/orders/207/pay status=200 duration_ms=225 user=support
+2026-11-24 10:37:15.026 INFO  [982b3dce] http - http_request method=GET path=/api/orders/98 status=200 duration_ms=26 user=priya
+2026-11-24 10:37:53.024 INFO  [e01e0c68] http - http_request method=GET path=/api/orders/165 status=200 duration_ms=24 user=support
+2026-11-24 10:38:25.668 WARN  [5a1eb8b8] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:38:25.670 WARN  [5a1eb8b8] http - http_request method=GET path=/api/orders status=200 duration_ms=3670 user=priya
+2026-11-24 10:39:26.002 WARN  [04969e5e] errors - api_error code=VALIDATION_FAILED message="customerName, product, quantity (>=1) and amount (>0) are required"
+2026-11-24 10:39:26.004 WARN  [04969e5e] http - http_request method=POST path=/api/orders status=400 duration_ms=4 user=priya
+2026-11-24 10:39:52.650 WARN  [85f68587] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:39:52.652 WARN  [85f68587] http - http_request method=GET path=/api/orders status=200 duration_ms=3652 user=priya
+2026-11-24 10:40:15.022 INFO  [1230556d] orders - order_created id=217 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 10:40:15.024 INFO  [1230556d] http - http_request method=POST path=/api/orders status=201 duration_ms=24 user=support
+2026-11-24 10:41:04.022 INFO  [e66a3379] http - http_request method=GET path=/api/orders/31 status=200 duration_ms=22 user=priya
+2026-11-24 10:42:29.497 WARN  [fcc128d2] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:42:29.499 WARN  [fcc128d2] http - http_request method=GET path=/api/orders status=200 duration_ms=3499 user=support
+2026-11-24 10:43:18.000 WARN  [aa7fd660] auth - login_failed user=priya reason=bad_credentials
+2026-11-24 10:43:18.040 WARN  [aa7fd660] http - http_request method=POST path=/api/auth/login status=401 duration_ms=40 user=null
+2026-11-24 10:44:02.000 INFO  [e118fee9] auth - login_success user=support
+2026-11-24 10:44:02.035 INFO  [e118fee9] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 10:44:35.013 INFO  [97f06f02] http - http_request method=GET path=/api/orders/37 status=200 duration_ms=13 user=support
+2026-11-24 10:45:18.008 INFO  [21d69d3a] http - http_request method=GET path=/api/orders/162 status=200 duration_ms=8 user=support
+2026-11-24 10:46:26.707 WARN  [eb582718] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:46:26.709 WARN  [eb582718] http - http_request method=GET path=/api/orders status=200 duration_ms=3709 user=priya
+2026-11-24 10:47:17.478 WARN  [62c4241e] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:47:17.480 WARN  [62c4241e] http - http_request method=GET path=/api/orders status=200 duration_ms=3480 user=priya
+2026-11-24 10:48:08.664 WARN  [b2a8cc31] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:48:08.666 WARN  [b2a8cc31] http - http_request method=GET path=/api/orders status=200 duration_ms=3666 user=priya
+2026-11-24 10:48:37.558 WARN  [5cb3a021] orders - slow_query table=orders note=full_scan_missing_index
+2026-11-24 10:48:37.560 WARN  [5cb3a021] http - http_request method=GET path=/api/orders status=200 duration_ms=3560 user=priya
+2026-11-24 10:49:01.056 INFO  [7b85dccb] http - http_request method=GET path=/api/orders status=200 duration_ms=56 user=priya
+2026-11-24 10:49:42.020 INFO  [a8e9bec1] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=priya
+2026-11-24 10:50:47.000 INFO  [9abe6ece] auth - login_success user=support
+2026-11-24 10:50:47.035 INFO  [9abe6ece] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 10:51:25.033 INFO  [95a5d542] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=priya
+2026-11-24 10:52:09.035 INFO  [dea57bf7] http - http_request method=GET path=/api/orders status=200 duration_ms=35 user=support
+2026-11-24 10:53:17.170 INFO  [5ec742c8] orders - payment_success order_id=210 amount=450.00
+2026-11-24 10:53:17.172 INFO  [5ec742c8] http - http_request method=POST path=/api/orders/210/pay status=200 duration_ms=172 user=priya
+2026-11-24 10:53:40.021 INFO  [403dc252] orders - order_created id=218 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 10:53:40.023 INFO  [403dc252] http - http_request method=POST path=/api/orders status=201 duration_ms=23 user=priya
+2026-11-24 10:54:27.031 INFO  [0441c695] http - http_request method=GET path=/api/orders status=200 duration_ms=31 user=priya
+2026-11-24 10:55:37.222 INFO  [32722e0a] orders - payment_success order_id=215 amount=450.00
+2026-11-24 10:55:37.224 INFO  [32722e0a] http - http_request method=POST path=/api/orders/215/pay status=200 duration_ms=224 user=priya
+2026-11-24 10:56:43.054 INFO  [fbd0b4fd] http - http_request method=GET path=/api/orders status=200 duration_ms=54 user=support
+2026-11-24 10:57:29.014 INFO  [8fff1f18] http - http_request method=GET path=/api/orders/36 status=200 duration_ms=14 user=priya
+2026-11-24 10:58:20.000 INFO  [77091ce5] auth - login_success user=support
+2026-11-24 10:58:20.035 INFO  [77091ce5] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 10:59:15.034 INFO  [5f0cd031] http - http_request method=GET path=/api/orders status=200 duration_ms=34 user=support
+2026-11-24 10:59:56.055 INFO  [f573e0f4] http - http_request method=GET path=/api/orders status=200 duration_ms=55 user=priya
+2026-11-24 11:01:03.023 INFO  [de6efc9f] http - http_request method=GET path=/api/orders status=200 duration_ms=23 user=priya
+2026-11-24 11:01:42.025 INFO  [99346eea] http - http_request method=GET path=/api/orders/101 status=200 duration_ms=25 user=priya
+2026-11-24 11:02:12.059 INFO  [d4b6578c] http - http_request method=GET path=/api/orders status=200 duration_ms=59 user=support
+2026-11-24 11:03:03.019 INFO  [39c4cf8d] http - http_request method=GET path=/api/orders/86 status=200 duration_ms=19 user=support
+2026-11-24 11:03:50.015 INFO  [0a9bc3b6] http - http_request method=GET path=/api/orders/63 status=200 duration_ms=15 user=support
+2026-11-24 11:04:45.031 INFO  [fe48341e] http - http_request method=GET path=/api/orders status=200 duration_ms=31 user=support
+2026-11-24 11:05:21.314 INFO  [1de31aef] orders - payment_success order_id=216 amount=450.00
+2026-11-24 11:05:21.316 INFO  [1de31aef] http - http_request method=POST path=/api/orders/216/pay status=200 duration_ms=316 user=support
+2026-11-24 11:06:07.029 INFO  [19a598d0] http - http_request method=GET path=/api/orders status=200 duration_ms=29 user=support
+2026-11-24 11:07:15.009 INFO  [5c61af89] http - http_request method=GET path=/api/orders/148 status=200 duration_ms=9 user=support
+2026-11-24 11:08:18.023 INFO  [c07e1a3d] http - http_request method=GET path=/api/orders status=200 duration_ms=23 user=support
+2026-11-24 11:09:02.040 INFO  [4376bb46] orders - order_created id=219 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 11:09:02.042 INFO  [4376bb46] http - http_request method=POST path=/api/orders status=201 duration_ms=42 user=priya
+2026-11-24 11:09:23.053 INFO  [d27942f0] http - http_request method=GET path=/api/orders status=200 duration_ms=53 user=support
+2026-11-24 11:11:22.060 INFO  [997e01a4] http - http_request method=GET path=/api/orders status=200 duration_ms=60 user=support
+2026-11-24 11:12:50.017 INFO  [02492fa5] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=support
+2026-11-24 11:13:43.000 INFO  [7d58f312] auth - login_success user=support
+2026-11-24 11:13:43.035 INFO  [7d58f312] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 11:14:49.057 INFO  [acb612c5] http - http_request method=GET path=/api/orders status=200 duration_ms=57 user=priya
+2026-11-24 11:15:11.137 INFO  [3a9235c9] orders - payment_success order_id=211 amount=450.00
+2026-11-24 11:15:11.139 INFO  [3a9235c9] http - http_request method=POST path=/api/orders/211/pay status=200 duration_ms=139 user=support
+2026-11-24 11:16:12.000 WARN  [f3ff3c35] auth - login_failed user=priya reason=bad_credentials
+2026-11-24 11:16:12.040 WARN  [f3ff3c35] http - http_request method=POST path=/api/auth/login status=401 duration_ms=40 user=null
+2026-11-24 11:17:12.008 INFO  [be3bf5ae] http - http_request method=GET path=/api/orders/112 status=200 duration_ms=8 user=priya
+2026-11-24 11:17:38.045 INFO  [5812cf8e] http - http_request method=GET path=/api/orders status=200 duration_ms=45 user=support
+2026-11-24 11:18:10.058 INFO  [6c983360] http - http_request method=GET path=/api/orders status=200 duration_ms=58 user=priya
+2026-11-24 11:19:08.027 INFO  [797eb415] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=support
+2026-11-24 11:20:58.005 INFO  [a3d9c70f] http - http_request method=GET path=/api/orders/61 status=200 duration_ms=5 user=support
+2026-11-24 11:21:44.020 INFO  [e61fd4c8] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=priya
+2026-11-24 11:22:35.022 INFO  [f36f6837] http - http_request method=GET path=/api/orders status=200 duration_ms=22 user=priya
+2026-11-24 11:23:37.000 INFO  [b7ca086f] auth - login_success user=priya
+2026-11-24 11:23:37.035 INFO  [b7ca086f] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 11:24:11.029 INFO  [26aa0dd0] http - http_request method=GET path=/api/orders status=200 duration_ms=29 user=priya
+2026-11-24 11:25:16.033 INFO  [2ea4730c] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=priya
+2026-11-24 11:25:48.223 INFO  [fc1ec4ff] orders - payment_success order_id=206 amount=450.00
+2026-11-24 11:25:48.225 INFO  [fc1ec4ff] http - http_request method=POST path=/api/orders/206/pay status=200 duration_ms=225 user=support
+2026-11-24 11:26:39.060 INFO  [0c0dec21] http - http_request method=GET path=/api/orders status=200 duration_ms=60 user=support
+2026-11-24 11:27:11.014 INFO  [ead2d4ad] http - http_request method=GET path=/api/orders/68 status=200 duration_ms=14 user=support
+2026-11-24 11:27:37.026 INFO  [1124444a] http - http_request method=GET path=/api/orders/58 status=200 duration_ms=26 user=priya
+2026-11-24 11:28:00.000 INFO  [11eb4775] auth - login_success user=support
+2026-11-24 11:28:00.035 INFO  [11eb4775] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 11:28:23.046 INFO  [6be79ae4] http - http_request method=GET path=/api/orders status=200 duration_ms=46 user=support
+2026-11-24 11:28:52.011 INFO  [24889261] http - http_request method=GET path=/api/orders status=200 duration_ms=11 user=priya
+2026-11-24 11:29:23.053 INFO  [11576408] http - http_request method=GET path=/api/orders status=200 duration_ms=53 user=priya
+2026-11-24 11:30:03.000 WARN  [8ecaed73] auth - login_failed user=priya reason=bad_credentials
+2026-11-24 11:30:03.040 WARN  [8ecaed73] http - http_request method=POST path=/api/auth/login status=401 duration_ms=40 user=null
+2026-11-24 11:30:33.049 INFO  [4e70d3da] http - http_request method=GET path=/api/orders status=200 duration_ms=49 user=priya
+2026-11-24 11:31:26.050 INFO  [e987e28a] http - http_request method=GET path=/api/orders status=200 duration_ms=50 user=priya
+2026-11-24 11:32:32.344 INFO  [6a0928a4] orders - payment_success order_id=214 amount=450.00
+2026-11-24 11:32:32.346 INFO  [6a0928a4] http - http_request method=POST path=/api/orders/214/pay status=200 duration_ms=346 user=priya
+2026-11-24 11:33:02.025 INFO  [866059cf] http - http_request method=GET path=/api/orders status=200 duration_ms=25 user=support
+2026-11-24 11:33:27.015 INFO  [22c30c69] http - http_request method=GET path=/api/orders status=200 duration_ms=15 user=priya
+2026-11-24 11:34:22.057 INFO  [1af89352] http - http_request method=GET path=/api/orders status=200 duration_ms=57 user=support
+2026-11-24 11:35:01.053 INFO  [772fe0a9] http - http_request method=GET path=/api/orders status=200 duration_ms=53 user=priya
+2026-11-24 11:35:51.036 INFO  [70708cd1] http - http_request method=GET path=/api/orders status=200 duration_ms=36 user=support
+2026-11-24 11:36:23.038 INFO  [f13b2dc8] http - http_request method=GET path=/api/orders status=200 duration_ms=38 user=priya
+2026-11-24 11:36:44.048 INFO  [37350f94] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=priya
+2026-11-24 11:37:53.010 INFO  [979fb4d0] http - http_request method=GET path=/api/orders status=200 duration_ms=10 user=priya
+2026-11-24 11:38:42.249 INFO  [1717cf5b] orders - payment_success order_id=205 amount=450.00
+2026-11-24 11:38:42.251 INFO  [1717cf5b] http - http_request method=POST path=/api/orders/205/pay status=200 duration_ms=251 user=support
+2026-11-24 11:39:14.303 INFO  [db3254c3] orders - payment_success order_id=214 amount=450.00
+2026-11-24 11:39:14.305 INFO  [db3254c3] http - http_request method=POST path=/api/orders/214/pay status=200 duration_ms=305 user=support
+2026-11-24 11:40:50.053 INFO  [379ff42d] http - http_request method=GET path=/api/orders status=200 duration_ms=53 user=support
+2026-11-24 11:41:54.000 INFO  [b7d7d768] auth - login_success user=priya
+2026-11-24 11:41:54.035 INFO  [b7d7d768] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 11:42:33.002 WARN  [5930fd29] errors - api_error code=VALIDATION_FAILED message="customerName, product, quantity (>=1) and amount (>0) are required"
+2026-11-24 11:42:33.004 WARN  [5930fd29] http - http_request method=POST path=/api/orders status=400 duration_ms=4 user=support
+2026-11-24 11:43:07.017 INFO  [10d59a4d] http - http_request method=GET path=/api/orders/120 status=200 duration_ms=17 user=support
+2026-11-24 11:44:17.000 INFO  [0dd0f810] auth - login_success user=priya
+2026-11-24 11:44:17.035 INFO  [0dd0f810] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 11:45:08.000 INFO  [006f5502] auth - login_success user=support
+2026-11-24 11:45:08.035 INFO  [006f5502] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 11:45:44.008 ERROR [05bee14a] orders - payment_failed order_id=214 provider=MockPay error=gateway_timeout timeout_ms=5000
+2026-11-24 11:45:44.008 ERROR [05bee14a] errors - api_error code=PAYMENT_GATEWAY_ERROR message="Payment provider did not respond. Order kept as PAYMENT_FAILED, it is safe to retry."
+2026-11-24 11:45:44.010 ERROR [05bee14a] http - http_request method=POST path=/api/orders/214/pay status=502 duration_ms=5010 user=support
+2026-11-24 11:46:37.028 INFO  [7733b4ac] http - http_request method=GET path=/api/orders status=200 duration_ms=28 user=support
+2026-11-24 11:47:31.031 ERROR [229325d3] orders - payment_failed order_id=207 provider=MockPay error=gateway_timeout timeout_ms=5000
+2026-11-24 11:47:31.031 ERROR [229325d3] errors - api_error code=PAYMENT_GATEWAY_ERROR message="Payment provider did not respond. Order kept as PAYMENT_FAILED, it is safe to retry."
+2026-11-24 11:47:31.033 ERROR [229325d3] http - http_request method=POST path=/api/orders/207/pay status=502 duration_ms=5033 user=priya
+2026-11-24 11:48:03.025 ERROR [4ce5f8a9] orders - payment_failed order_id=212 provider=MockPay error=gateway_timeout timeout_ms=5000
+2026-11-24 11:48:03.025 ERROR [4ce5f8a9] errors - api_error code=PAYMENT_GATEWAY_ERROR message="Payment provider did not respond. Order kept as PAYMENT_FAILED, it is safe to retry."
+2026-11-24 11:48:03.027 ERROR [4ce5f8a9] http - http_request method=POST path=/api/orders/212/pay status=502 duration_ms=5027 user=priya
+2026-11-24 11:48:22.018 INFO  [3561fcb0] http - http_request method=GET path=/api/orders/140 status=200 duration_ms=18 user=support
+2026-11-24 11:48:48.013 INFO  [d287f6bc] http - http_request method=GET path=/api/orders status=200 duration_ms=13 user=support
+2026-11-24 11:49:21.053 INFO  [3d9a273e] http - http_request method=GET path=/api/orders status=200 duration_ms=53 user=support
+2026-11-24 11:50:09.034 INFO  [bf63960f] http - http_request method=GET path=/api/orders status=200 duration_ms=34 user=support
+2026-11-24 11:50:58.022 INFO  [4f74fdbc] orders - order_created id=221 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 11:50:58.024 INFO  [4f74fdbc] http - http_request method=POST path=/api/orders status=201 duration_ms=24 user=support
+2026-11-24 11:51:36.013 INFO  [5d2df277] http - http_request method=GET path=/api/orders/96 status=200 duration_ms=13 user=priya
+2026-11-24 11:52:08.023 INFO  [2e523987] http - http_request method=GET path=/api/orders status=200 duration_ms=23 user=priya
+2026-11-24 11:52:43.045 INFO  [575c807f] http - http_request method=GET path=/api/orders status=200 duration_ms=45 user=support
+2026-11-24 11:53:15.024 INFO  [6fddf60f] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 11:53:50.014 INFO  [e7200418] orders - order_created id=222 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 11:53:50.016 INFO  [e7200418] http - http_request method=POST path=/api/orders status=201 duration_ms=16 user=support
+2026-11-24 11:54:16.019 INFO  [0da0b214] http - http_request method=GET path=/api/orders/210 status=200 duration_ms=19 user=support
+2026-11-24 11:55:04.006 ERROR [00e7e92f] orders - payment_failed order_id=214 provider=MockPay error=gateway_timeout timeout_ms=5000
+2026-11-24 11:55:04.006 ERROR [00e7e92f] errors - api_error code=PAYMENT_GATEWAY_ERROR message="Payment provider did not respond. Order kept as PAYMENT_FAILED, it is safe to retry."
+2026-11-24 11:55:04.008 ERROR [00e7e92f] http - http_request method=POST path=/api/orders/214/pay status=502 duration_ms=5008 user=support
+2026-11-24 11:55:22.007 INFO  [cd6dbf35] http - http_request method=GET path=/api/orders/212 status=200 duration_ms=7 user=support
+2026-11-24 11:56:05.024 INFO  [2f7b3c4d] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=support
+2026-11-24 11:57:14.046 INFO  [459fc8d6] http - http_request method=GET path=/api/orders status=200 duration_ms=46 user=support
+2026-11-24 11:58:19.031 INFO  [2402296a] http - http_request method=GET path=/api/orders status=200 duration_ms=31 user=priya
+2026-11-24 11:59:00.024 INFO  [8c0d217e] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=support
+2026-11-24 11:59:27.025 ERROR [ab0ebadf] orders - payment_failed order_id=217 provider=MockPay error=gateway_timeout timeout_ms=5000
+2026-11-24 11:59:27.025 ERROR [ab0ebadf] errors - api_error code=PAYMENT_GATEWAY_ERROR message="Payment provider did not respond. Order kept as PAYMENT_FAILED, it is safe to retry."
+2026-11-24 11:59:27.027 ERROR [ab0ebadf] http - http_request method=POST path=/api/orders/217/pay status=502 duration_ms=5027 user=support
+2026-11-24 12:00:25.027 INFO  [b23f27de] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=priya
+2026-11-24 12:00:49.039 INFO  [1ae707f1] http - http_request method=GET path=/api/orders status=200 duration_ms=39 user=support
+2026-11-24 12:01:44.014 INFO  [7224dd46] http - http_request method=GET path=/api/orders status=200 duration_ms=14 user=priya
+2026-11-24 12:02:54.015 INFO  [c8a628ff] orders - order_created id=223 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 12:02:54.017 INFO  [c8a628ff] http - http_request method=POST path=/api/orders status=201 duration_ms=17 user=priya
+2026-11-24 12:03:55.025 INFO  [fc101d0a] http - http_request method=GET path=/api/orders status=200 duration_ms=25 user=support
+2026-11-24 12:04:41.022 INFO  [abbd4e0a] orders - order_created id=224 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 12:04:41.024 INFO  [abbd4e0a] http - http_request method=POST path=/api/orders status=201 duration_ms=24 user=priya
+2026-11-24 12:05:48.009 INFO  [e312d535] http - http_request method=GET path=/api/orders status=200 duration_ms=9 user=priya
+2026-11-24 12:06:57.019 INFO  [f0d94238] orders - order_created id=225 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 12:06:57.021 INFO  [f0d94238] http - http_request method=POST path=/api/orders status=201 duration_ms=21 user=priya
+2026-11-24 12:07:17.000 INFO  [f07539ae] auth - login_success user=priya
+2026-11-24 12:07:17.035 INFO  [f07539ae] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 12:08:04.304 INFO  [d21d91be] orders - payment_success order_id=222 amount=450.00
+2026-11-24 12:08:04.306 INFO  [d21d91be] http - http_request method=POST path=/api/orders/222/pay status=200 duration_ms=306 user=support
+2026-11-24 12:08:53.011 INFO  [57aeba7f] http - http_request method=GET path=/api/orders status=200 duration_ms=11 user=support
+2026-11-24 12:09:48.032 INFO  [3d7c410e] orders - order_created id=226 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 12:09:48.034 INFO  [3d7c410e] http - http_request method=POST path=/api/orders status=201 duration_ms=34 user=support
+2026-11-24 12:10:31.026 INFO  [63b6a150] http - http_request method=GET path=/api/orders status=200 duration_ms=26 user=support
+2026-11-24 12:11:01.000 INFO  [3ea32cf6] auth - login_success user=support
+2026-11-24 12:11:01.035 INFO  [3ea32cf6] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 12:11:27.030 INFO  [ff67623d] http - http_request method=GET path=/api/orders/207 status=200 duration_ms=30 user=priya
+2026-11-24 12:11:59.010 INFO  [2e2494a5] http - http_request method=GET path=/api/orders status=200 duration_ms=10 user=priya
+2026-11-24 12:12:49.048 INFO  [29b9092d] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=priya
+2026-11-24 12:13:33.000 INFO  [b802a713] auth - login_success user=support
+2026-11-24 12:13:33.035 INFO  [b802a713] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 12:14:32.032 INFO  [99f8535e] orders - order_created id=227 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 12:14:32.034 INFO  [99f8535e] http - http_request method=POST path=/api/orders status=201 duration_ms=34 user=support
+2026-11-24 12:15:04.021 INFO  [a9858490] http - http_request method=GET path=/api/orders status=200 duration_ms=21 user=priya
+2026-11-24 12:15:26.000 INFO  [b0a61ede] auth - login_success user=priya
+2026-11-24 12:15:26.035 INFO  [b0a61ede] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 12:15:56.017 INFO  [27eb900b] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=priya
+2026-11-24 12:16:31.043 INFO  [3bb9d9e9] http - http_request method=GET path=/api/orders status=200 duration_ms=43 user=support
+2026-11-24 12:17:39.032 INFO  [1d1ec15b] orders - order_created id=228 amount=3100.00 product="Pressure Sensor PS-200"
+2026-11-24 12:17:39.034 INFO  [1d1ec15b] http - http_request method=POST path=/api/orders status=201 duration_ms=34 user=support
+2026-11-24 12:18:28.026 INFO  [99dde27c] orders - order_created id=229 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 12:18:28.028 INFO  [99dde27c] http - http_request method=POST path=/api/orders status=201 duration_ms=28 user=priya
+2026-11-24 12:19:12.036 INFO  [1ac843bd] http - http_request method=GET path=/api/orders status=200 duration_ms=36 user=priya
+2026-11-24 12:19:43.039 INFO  [3e619af9] http - http_request method=GET path=/api/orders status=200 duration_ms=39 user=support
+2026-11-24 12:20:32.047 INFO  [4e281dcd] http - http_request method=GET path=/api/orders status=200 duration_ms=47 user=support
+2026-11-24 12:21:41.322 INFO  [6339f5b9] orders - payment_success order_id=229 amount=450.00
+2026-11-24 12:21:41.324 INFO  [6339f5b9] http - http_request method=POST path=/api/orders/229/pay status=200 duration_ms=324 user=priya
+2026-11-24 12:22:07.035 INFO  [a60e3805] http - http_request method=GET path=/api/orders status=200 duration_ms=35 user=support
+2026-11-24 12:22:50.138 INFO  [3daf4d50] orders - payment_success order_id=215 amount=450.00
+2026-11-24 12:22:50.140 INFO  [3daf4d50] http - http_request method=POST path=/api/orders/215/pay status=200 duration_ms=140 user=support
+2026-11-24 12:23:50.054 INFO  [63bbce4a] http - http_request method=GET path=/api/orders status=200 duration_ms=54 user=support
+2026-11-24 12:24:30.040 INFO  [40f219ac] http - http_request method=GET path=/api/orders status=200 duration_ms=40 user=support
+2026-11-24 12:25:14.012 INFO  [7947fd89] http - http_request method=GET path=/api/orders status=200 duration_ms=12 user=support
+2026-11-24 12:26:13.039 INFO  [2de6a1df] http - http_request method=GET path=/api/orders status=200 duration_ms=39 user=support
+2026-11-24 12:26:51.002 WARN  [55cd21d5] errors - api_error code=VALIDATION_FAILED message="customerName, product, quantity (>=1) and amount (>0) are required"
+2026-11-24 12:26:51.004 WARN  [55cd21d5] http - http_request method=POST path=/api/orders status=400 duration_ms=4 user=support
+2026-11-24 12:27:33.047 INFO  [1734f278] http - http_request method=GET path=/api/orders status=200 duration_ms=47 user=priya
+2026-11-24 12:28:10.040 INFO  [dc61f200] http - http_request method=GET path=/api/orders status=200 duration_ms=40 user=priya
+2026-11-24 12:29:00.015 INFO  [7f385bb9] http - http_request method=GET path=/api/orders/158 status=200 duration_ms=15 user=support
+2026-11-24 12:29:43.033 INFO  [df8f5635] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=support
+2026-11-24 12:30:13.038 INFO  [578e48c0] orders - order_created id=231 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 12:30:13.040 INFO  [578e48c0] http - http_request method=POST path=/api/orders status=201 duration_ms=40 user=priya
+2026-11-24 12:30:49.302 INFO  [23bc39f6] orders - payment_success order_id=217 amount=450.00
+2026-11-24 12:30:49.304 INFO  [23bc39f6] http - http_request method=POST path=/api/orders/217/pay status=200 duration_ms=304 user=support
+2026-11-24 12:31:37.042 INFO  [28b61e42] http - http_request method=GET path=/api/orders status=200 duration_ms=42 user=support
+2026-11-24 12:32:37.024 INFO  [d7a1e7ad] orders - order_created id=232 amount=3100.00 product="Pressure Sensor PS-200"
+2026-11-24 12:32:37.026 INFO  [d7a1e7ad] http - http_request method=POST path=/api/orders status=201 duration_ms=26 user=priya
+2026-11-24 12:33:33.056 INFO  [ff406e29] http - http_request method=GET path=/api/orders status=200 duration_ms=56 user=support
+2026-11-24 12:33:58.047 INFO  [bf4d1e89] http - http_request method=GET path=/api/orders status=200 duration_ms=47 user=priya
+2026-11-24 12:35:05.041 INFO  [23fe640c] http - http_request method=GET path=/api/orders status=200 duration_ms=41 user=support
+2026-11-24 12:35:41.036 INFO  [890bedfb] orders - order_created id=233 amount=3100.00 product="Pressure Sensor PS-200"
+2026-11-24 12:35:41.038 INFO  [890bedfb] http - http_request method=POST path=/api/orders status=201 duration_ms=38 user=priya
+2026-11-24 12:36:03.047 INFO  [caf3dcea] http - http_request method=GET path=/api/orders status=200 duration_ms=47 user=support
+2026-11-24 12:37:03.031 INFO  [9715f7a7] http - http_request method=GET path=/api/orders status=200 duration_ms=31 user=priya
+2026-11-24 12:37:26.005 INFO  [a493e9d7] http - http_request method=GET path=/api/orders/157 status=200 duration_ms=5 user=support
+2026-11-24 12:37:49.016 INFO  [821f866e] http - http_request method=GET path=/api/orders/78 status=200 duration_ms=16 user=support
+2026-11-24 12:38:43.027 INFO  [96dd44ee] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=support
+2026-11-24 12:39:40.047 INFO  [b54e254b] http - http_request method=GET path=/api/orders status=200 duration_ms=47 user=support
+2026-11-24 12:40:30.059 INFO  [647a76c2] http - http_request method=GET path=/api/orders status=200 duration_ms=59 user=support
+2026-11-24 12:41:05.026 INFO  [22be9b61] http - http_request method=GET path=/api/orders/17 status=200 duration_ms=26 user=support
+2026-11-24 12:42:15.024 INFO  [07085ec8] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 12:42:35.031 INFO  [279490a3] orders - order_created id=234 amount=3100.00 product="Pressure Sensor PS-200"
+2026-11-24 12:42:35.033 INFO  [279490a3] http - http_request method=POST path=/api/orders status=201 duration_ms=33 user=support
+2026-11-24 12:43:23.008 INFO  [b771887d] http - http_request method=GET path=/api/orders status=200 duration_ms=8 user=priya
+2026-11-24 12:43:45.010 INFO  [68d0aca2] http - http_request method=GET path=/api/orders/104 status=200 duration_ms=10 user=support
+2026-11-24 12:44:08.043 INFO  [88668b84] http - http_request method=GET path=/api/orders status=200 duration_ms=43 user=support
+2026-11-24 12:45:10.020 INFO  [69bc1aad] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=support
+2026-11-24 12:46:03.378 INFO  [878912e0] orders - payment_success order_id=224 amount=450.00
+2026-11-24 12:46:03.380 INFO  [878912e0] http - http_request method=POST path=/api/orders/224/pay status=200 duration_ms=380 user=priya
+2026-11-24 12:46:42.011 INFO  [4eed82a8] http - http_request method=GET path=/api/orders status=200 duration_ms=11 user=support
+2026-11-24 12:47:48.026 INFO  [9af06aaa] orders - order_created id=235 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 12:47:48.028 INFO  [9af06aaa] http - http_request method=POST path=/api/orders status=201 duration_ms=28 user=priya
+2026-11-24 12:48:55.049 INFO  [1aa6bc46] http - http_request method=GET path=/api/orders status=200 duration_ms=49 user=priya
+2026-11-24 12:49:43.014 INFO  [e376f04e] http - http_request method=GET path=/api/orders status=200 duration_ms=14 user=support
+2026-11-24 12:50:19.036 INFO  [b614d016] orders - order_created id=236 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 12:50:19.038 INFO  [b614d016] http - http_request method=POST path=/api/orders status=201 duration_ms=38 user=support
+2026-11-24 12:51:23.034 INFO  [8d5b4ee4] orders - order_created id=237 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 12:51:23.036 INFO  [8d5b4ee4] http - http_request method=POST path=/api/orders status=201 duration_ms=36 user=priya
+2026-11-24 12:52:10.021 INFO  [3c722adc] http - http_request method=GET path=/api/orders status=200 duration_ms=21 user=priya
+2026-11-24 12:52:35.023 INFO  [4439465f] http - http_request method=GET path=/api/orders status=200 duration_ms=23 user=support
+2026-11-24 12:53:42.000 INFO  [e09da29a] auth - login_success user=support
+2026-11-24 12:53:42.035 INFO  [e09da29a] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 12:54:49.032 INFO  [24bcde10] http - http_request method=GET path=/api/orders status=200 duration_ms=32 user=priya
+2026-11-24 12:55:30.048 INFO  [3dda28cc] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=support
+2026-11-24 12:56:34.005 INFO  [d94428c2] http - http_request method=GET path=/api/orders/136 status=200 duration_ms=5 user=priya
+2026-11-24 12:57:21.017 INFO  [78fa562e] http - http_request method=GET path=/api/orders/79 status=200 duration_ms=17 user=support
+2026-11-24 12:58:20.005 INFO  [102228be] http - http_request method=GET path=/api/orders/44 status=200 duration_ms=5 user=support
+2026-11-24 12:58:47.017 INFO  [f4a73938] orders - order_created id=238 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 12:58:47.019 INFO  [f4a73938] http - http_request method=POST path=/api/orders status=201 duration_ms=19 user=support
+2026-11-24 12:59:51.016 INFO  [9adebfc4] http - http_request method=GET path=/api/orders status=200 duration_ms=16 user=support
+2026-11-24 13:00:55.002 WARN  [3447db6c] errors - api_error code=VALIDATION_FAILED message="customerName, product, quantity (>=1) and amount (>0) are required"
+2026-11-24 13:00:55.004 WARN  [3447db6c] http - http_request method=POST path=/api/orders status=400 duration_ms=4 user=support
+2026-11-24 13:01:52.060 INFO  [2208b6ba] http - http_request method=GET path=/api/orders status=200 duration_ms=60 user=priya
+2026-11-24 13:02:46.172 INFO  [304c3d9a] orders - payment_success order_id=236 amount=450.00
+2026-11-24 13:02:46.174 INFO  [304c3d9a] http - http_request method=POST path=/api/orders/236/pay status=200 duration_ms=174 user=support
+2026-11-24 13:03:21.010 INFO  [5c772f18] http - http_request method=GET path=/api/orders status=200 duration_ms=10 user=support
+2026-11-24 13:03:43.362 INFO  [3a66c185] orders - payment_success order_id=233 amount=450.00
+2026-11-24 13:03:43.364 INFO  [3a66c185] http - http_request method=POST path=/api/orders/233/pay status=200 duration_ms=364 user=support
+2026-11-24 13:04:09.056 INFO  [6fdecd3a] http - http_request method=GET path=/api/orders status=200 duration_ms=56 user=support
+2026-11-24 13:05:10.029 INFO  [083d9654] http - http_request method=GET path=/api/orders status=200 duration_ms=29 user=support
+2026-11-24 13:05:57.024 INFO  [64236e4f] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 13:06:35.037 INFO  [f0ba5ee6] orders - order_created id=240 amount=3100.00 product="Pressure Sensor PS-200"
+2026-11-24 13:06:35.039 INFO  [f0ba5ee6] http - http_request method=POST path=/api/orders status=201 duration_ms=39 user=support
+2026-11-24 13:07:33.329 INFO  [2d0dbe89] orders - payment_success order_id=225 amount=450.00
+2026-11-24 13:07:33.331 INFO  [2d0dbe89] http - http_request method=POST path=/api/orders/225/pay status=200 duration_ms=331 user=priya
+2026-11-24 13:07:54.027 INFO  [5190a44f] http - http_request method=GET path=/api/orders/26 status=200 duration_ms=27 user=priya
+2026-11-24 13:08:17.022 INFO  [f5e1882e] orders - order_created id=241 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 13:08:17.024 INFO  [f5e1882e] http - http_request method=POST path=/api/orders status=201 duration_ms=24 user=support
+2026-11-24 13:08:47.020 INFO  [c2534ff7] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=priya
+2026-11-24 13:09:25.039 INFO  [f1708554] http - http_request method=GET path=/api/orders status=200 duration_ms=39 user=support
+2026-11-24 13:09:51.031 INFO  [d9cdb78d] orders - order_created id=242 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 13:09:51.033 INFO  [d9cdb78d] http - http_request method=POST path=/api/orders status=201 duration_ms=33 user=priya
+2026-11-24 13:10:33.011 INFO  [1be6da80] http - http_request method=GET path=/api/orders/41 status=200 duration_ms=11 user=priya
+2026-11-24 13:11:37.029 INFO  [95b252a9] http - http_request method=GET path=/api/orders/29 status=200 duration_ms=29 user=support
+2026-11-24 13:12:02.285 INFO  [a98ef9ee] orders - payment_success order_id=230 amount=450.00
+2026-11-24 13:12:02.287 INFO  [a98ef9ee] http - http_request method=POST path=/api/orders/230/pay status=200 duration_ms=287 user=priya
+2026-11-24 13:12:44.033 INFO  [a835435d] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=support
+2026-11-24 13:13:51.049 INFO  [ad1eae60] http - http_request method=GET path=/api/orders status=200 duration_ms=49 user=support
+2026-11-24 13:14:12.024 INFO  [1ddbf80c] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 13:14:59.048 INFO  [ae5ded86] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=support
+2026-11-24 13:15:33.046 INFO  [3f918dde] http - http_request method=GET path=/api/orders status=200 duration_ms=46 user=priya
+2026-11-24 13:16:41.028 INFO  [43e7a18f] http - http_request method=GET path=/api/orders status=200 duration_ms=28 user=support
+2026-11-24 13:17:34.283 INFO  [42c01a39] orders - payment_success order_id=241 amount=450.00
+2026-11-24 13:17:34.285 INFO  [42c01a39] http - http_request method=POST path=/api/orders/241/pay status=200 duration_ms=285 user=support
+2026-11-24 13:18:04.057 INFO  [5c6a349c] http - http_request method=GET path=/api/orders status=200 duration_ms=57 user=priya
+2026-11-24 13:18:40.037 INFO  [4a9122ce] http - http_request method=GET path=/api/orders status=200 duration_ms=37 user=support
+2026-11-24 13:19:41.027 INFO  [810546be] http - http_request method=GET path=/api/orders/69 status=200 duration_ms=27 user=support
+2026-11-24 13:20:40.032 INFO  [5fc76ce6] orders - order_created id=243 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 13:20:40.034 INFO  [5fc76ce6] http - http_request method=POST path=/api/orders status=201 duration_ms=34 user=support
+2026-11-24 13:21:33.028 INFO  [fa3d298a] http - http_request method=GET path=/api/orders status=200 duration_ms=28 user=priya
+2026-11-24 13:23:11.050 INFO  [0fa61581] http - http_request method=GET path=/api/orders status=200 duration_ms=50 user=support
+2026-11-24 13:23:37.017 INFO  [f842a178] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=support
+2026-11-24 13:24:47.016 INFO  [0bd24153] orders - order_created id=244 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 13:24:47.018 INFO  [0bd24153] http - http_request method=POST path=/api/orders status=201 duration_ms=18 user=priya
+2026-11-24 13:25:47.032 INFO  [3d7f2edc] http - http_request method=GET path=/api/orders status=200 duration_ms=32 user=support
+2026-11-24 13:26:36.058 INFO  [c4a67e99] http - http_request method=GET path=/api/orders status=200 duration_ms=58 user=support
+2026-11-24 13:27:23.005 INFO  [35140cc7] http - http_request method=GET path=/api/orders/162 status=200 duration_ms=5 user=support
+2026-11-24 13:27:52.004 WARN  [aba70db5] errors - api_error code=ORDER_NOT_FOUND message="Order 1004 does not exist"
+2026-11-24 13:27:52.006 WARN  [aba70db5] http - http_request method=GET path=/api/orders/1004 status=404 duration_ms=6 user=priya
+2026-11-24 13:28:27.034 INFO  [4f9595d4] orders - order_created id=245 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 13:28:27.036 INFO  [4f9595d4] http - http_request method=POST path=/api/orders status=201 duration_ms=36 user=priya
+2026-11-24 13:29:33.023 INFO  [d444bde5] orders - order_created id=246 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 13:29:33.025 INFO  [d444bde5] http - http_request method=POST path=/api/orders status=201 duration_ms=25 user=support
+2026-11-24 13:30:09.322 INFO  [fad0e926] orders - payment_success order_id=238 amount=450.00
+2026-11-24 13:30:09.324 INFO  [fad0e926] http - http_request method=POST path=/api/orders/238/pay status=200 duration_ms=324 user=support
+2026-11-24 13:31:14.035 INFO  [58b8cc6c] http - http_request method=GET path=/api/orders status=200 duration_ms=35 user=support
+2026-11-24 13:32:04.034 INFO  [a88c8c81] http - http_request method=GET path=/api/orders status=200 duration_ms=34 user=priya
+2026-11-24 13:32:57.123 INFO  [39b623fc] orders - payment_success order_id=241 amount=450.00
+2026-11-24 13:32:57.125 INFO  [39b623fc] http - http_request method=POST path=/api/orders/241/pay status=200 duration_ms=125 user=support
+2026-11-24 13:33:41.000 INFO  [bf153d77] auth - login_success user=priya
+2026-11-24 13:33:41.035 INFO  [bf153d77] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 13:34:07.021 INFO  [6433d175] http - http_request method=GET path=/api/orders status=200 duration_ms=21 user=support
+2026-11-24 13:34:37.019 INFO  [70fee99d] http - http_request method=GET path=/api/orders/26 status=200 duration_ms=19 user=support
+2026-11-24 13:35:31.039 INFO  [a331b3a5] orders - order_created id=247 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 13:35:31.041 INFO  [a331b3a5] http - http_request method=POST path=/api/orders status=201 duration_ms=41 user=support
+2026-11-24 13:36:14.037 INFO  [888ab6cc] http - http_request method=GET path=/api/orders status=200 duration_ms=37 user=priya
+2026-11-24 13:36:47.056 INFO  [84f73318] http - http_request method=GET path=/api/orders status=200 duration_ms=56 user=support
+2026-11-24 13:37:14.025 INFO  [b2c34d64] orders - order_created id=248 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 13:37:14.027 INFO  [b2c34d64] http - http_request method=POST path=/api/orders status=201 duration_ms=27 user=priya
+2026-11-24 13:37:37.034 INFO  [7720bb09] http - http_request method=GET path=/api/orders status=200 duration_ms=34 user=support
+2026-11-24 13:38:37.028 INFO  [b8a68d97] http - http_request method=GET path=/api/orders/28 status=200 duration_ms=28 user=priya
+2026-11-24 13:40:07.016 INFO  [dfe5b939] http - http_request method=GET path=/api/orders status=200 duration_ms=16 user=priya
+2026-11-24 13:41:16.358 INFO  [9af7c9f8] orders - payment_success order_id=239 amount=450.00
+2026-11-24 13:41:16.360 INFO  [9af7c9f8] http - http_request method=POST path=/api/orders/239/pay status=200 duration_ms=360 user=support
+2026-11-24 13:42:17.298 INFO  [a353592c] orders - payment_success order_id=237 amount=450.00
+2026-11-24 13:42:17.300 INFO  [a353592c] http - http_request method=POST path=/api/orders/237/pay status=200 duration_ms=300 user=support
+2026-11-24 13:43:19.025 INFO  [9006d98d] http - http_request method=GET path=/api/orders/76 status=200 duration_ms=25 user=priya
+2026-11-24 13:43:47.022 INFO  [66a13bae] http - http_request method=GET path=/api/orders status=200 duration_ms=22 user=priya
+2026-11-24 13:44:24.028 INFO  [7b4bb153] orders - order_created id=249 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 13:44:24.030 INFO  [7b4bb153] http - http_request method=POST path=/api/orders status=201 duration_ms=30 user=priya
+2026-11-24 13:44:44.049 INFO  [bbfa36e2] http - http_request method=GET path=/api/orders status=200 duration_ms=49 user=priya
+2026-11-24 13:45:23.007 INFO  [088a3465] http - http_request method=GET path=/api/orders/110 status=200 duration_ms=7 user=priya
+2026-11-24 13:46:25.027 INFO  [1ffb7761] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=priya
+2026-11-24 13:47:09.044 INFO  [e0fce37c] http - http_request method=GET path=/api/orders status=200 duration_ms=44 user=support
+2026-11-24 13:47:49.005 INFO  [2768181e] http - http_request method=GET path=/api/orders/89 status=200 duration_ms=5 user=support
+2026-11-24 13:48:51.012 INFO  [093d66af] http - http_request method=GET path=/api/orders status=200 duration_ms=12 user=support
+2026-11-24 13:49:52.014 INFO  [01416828] http - http_request method=GET path=/api/orders status=200 duration_ms=14 user=priya
+2026-11-24 13:50:49.349 INFO  [92097fe1] orders - payment_success order_id=239 amount=450.00
+2026-11-24 13:50:49.351 INFO  [92097fe1] http - http_request method=POST path=/api/orders/239/pay status=200 duration_ms=351 user=support
+2026-11-24 13:51:31.033 INFO  [9c1c7135] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=support
+2026-11-24 13:52:41.030 INFO  [3edb0dd1] http - http_request method=GET path=/api/orders/177 status=200 duration_ms=30 user=support
+2026-11-24 13:53:06.052 INFO  [7be01192] http - http_request method=GET path=/api/orders status=200 duration_ms=52 user=priya
+2026-11-24 13:53:39.016 INFO  [26ea4db5] orders - order_created id=250 amount=7200.00 product="Pressure Sensor PS-200"
+2026-11-24 13:53:39.018 INFO  [26ea4db5] http - http_request method=POST path=/api/orders status=201 duration_ms=18 user=support
+2026-11-24 13:54:34.022 INFO  [0fb2b3ea] http - http_request method=GET path=/api/orders status=200 duration_ms=22 user=support
+2026-11-24 13:55:02.009 INFO  [8862bfce] http - http_request method=GET path=/api/orders/15 status=200 duration_ms=9 user=priya
+2026-11-24 13:56:06.018 INFO  [c6959af2] http - http_request method=GET path=/api/orders status=200 duration_ms=18 user=priya
+2026-11-24 13:57:00.028 INFO  [c1710f89] http - http_request method=GET path=/api/orders status=200 duration_ms=28 user=support
+2026-11-24 13:57:49.026 INFO  [737b4def] orders - order_created id=251 amount=7200.00 product="Pressure Sensor PS-200"
+2026-11-24 13:57:49.028 INFO  [737b4def] http - http_request method=POST path=/api/orders status=201 duration_ms=28 user=priya
+2026-11-24 13:58:52.031 INFO  [60de584d] http - http_request method=GET path=/api/orders status=200 duration_ms=31 user=support
+2026-11-24 13:59:52.010 INFO  [cca7fa49] http - http_request method=GET path=/api/orders status=200 duration_ms=10 user=support
+2026-11-24 14:00:55.379 INFO  [0aa27f15] orders - payment_success order_id=239 amount=450.00
+2026-11-24 14:00:55.381 INFO  [0aa27f15] http - http_request method=POST path=/api/orders/239/pay status=200 duration_ms=381 user=priya
+2026-11-24 14:01:45.135 INFO  [e2c24a40] orders - payment_success order_id=240 amount=450.00
+2026-11-24 14:01:45.137 INFO  [e2c24a40] http - http_request method=POST path=/api/orders/240/pay status=200 duration_ms=137 user=priya
+2026-11-24 14:02:18.034 INFO  [30f79587] orders - order_created id=252 amount=3100.00 product="Pressure Sensor PS-200"
+2026-11-24 14:02:18.036 INFO  [30f79587] http - http_request method=POST path=/api/orders status=201 duration_ms=36 user=priya
+2026-11-24 14:03:01.011 INFO  [fb6c2f23] http - http_request method=GET path=/api/orders/135 status=200 duration_ms=11 user=priya
+2026-11-24 14:03:39.024 INFO  [bd0b3e80] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 14:04:34.299 INFO  [fddc83c5] orders - payment_success order_id=246 amount=450.00
+2026-11-24 14:04:34.301 INFO  [fddc83c5] http - http_request method=POST path=/api/orders/246/pay status=200 duration_ms=301 user=support
+2026-11-24 14:05:25.025 INFO  [7a859241] http - http_request method=GET path=/api/orders status=200 duration_ms=25 user=priya
+2026-11-24 14:07:18.216 INFO  [e1fb915f] orders - payment_success order_id=247 amount=450.00
+2026-11-24 14:07:18.218 INFO  [e1fb915f] http - http_request method=POST path=/api/orders/247/pay status=200 duration_ms=218 user=priya
+2026-11-24 14:07:58.048 INFO  [13e774cd] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=priya
+2026-11-24 14:08:23.043 INFO  [f4d3f6c4] http - http_request method=GET path=/api/orders status=200 duration_ms=43 user=support
+2026-11-24 14:09:08.014 INFO  [cc8722bd] http - http_request method=GET path=/api/orders status=200 duration_ms=14 user=support
+2026-11-24 14:09:28.038 INFO  [f2b95db3] http - http_request method=GET path=/api/orders status=200 duration_ms=38 user=support
+2026-11-24 14:10:26.193 INFO  [8df967a6] orders - payment_success order_id=249 amount=450.00
+2026-11-24 14:10:26.195 INFO  [8df967a6] http - http_request method=POST path=/api/orders/249/pay status=200 duration_ms=195 user=support
+2026-11-24 14:11:26.050 INFO  [0ca247b5] http - http_request method=GET path=/api/orders status=200 duration_ms=50 user=support
+2026-11-24 14:12:26.018 INFO  [80746994] orders - order_created id=253 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 14:12:26.020 INFO  [80746994] http - http_request method=POST path=/api/orders status=201 duration_ms=20 user=priya
+2026-11-24 14:12:48.306 INFO  [c3d2365b] orders - payment_success order_id=238 amount=450.00
+2026-11-24 14:12:48.308 INFO  [c3d2365b] http - http_request method=POST path=/api/orders/238/pay status=200 duration_ms=308 user=priya
+2026-11-24 14:13:16.010 INFO  [64001311] http - http_request method=GET path=/api/orders/67 status=200 duration_ms=10 user=priya
+2026-11-24 14:14:02.035 INFO  [b08c94eb] http - http_request method=GET path=/api/orders status=200 duration_ms=35 user=support
+2026-11-24 14:14:58.004 WARN  [edc1cb20] errors - api_error code=ORDER_NOT_FOUND message="Order 1034 does not exist"
+2026-11-24 14:14:58.006 WARN  [edc1cb20] http - http_request method=GET path=/api/orders/1034 status=404 duration_ms=6 user=support
+2026-11-24 14:15:25.007 INFO  [48230d87] http - http_request method=GET path=/api/orders/236 status=200 duration_ms=7 user=priya
+2026-11-24 14:15:45.009 INFO  [d8ecba7b] http - http_request method=GET path=/api/orders/241 status=200 duration_ms=9 user=priya
+2026-11-24 14:16:35.011 INFO  [87376244] http - http_request method=GET path=/api/orders/22 status=200 duration_ms=11 user=priya
+2026-11-24 14:17:04.008 INFO  [8365b975] http - http_request method=GET path=/api/orders status=200 duration_ms=8 user=support
+2026-11-24 14:18:07.000 WARN  [e9b5f511] auth - login_failed user=priya reason=bad_credentials
+2026-11-24 14:18:07.040 WARN  [e9b5f511] http - http_request method=POST path=/api/auth/login status=401 duration_ms=40 user=null
+2026-11-24 14:18:32.359 INFO  [c2f5cc18] orders - payment_success order_id=242 amount=450.00
+2026-11-24 14:18:32.361 INFO  [c2f5cc18] http - http_request method=POST path=/api/orders/242/pay status=200 duration_ms=361 user=support
+2026-11-24 14:18:53.036 INFO  [9fcebbab] orders - order_created id=254 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 14:18:53.038 INFO  [9fcebbab] http - http_request method=POST path=/api/orders status=201 duration_ms=38 user=priya
+2026-11-24 14:19:24.055 INFO  [f1b3486a] http - http_request method=GET path=/api/orders status=200 duration_ms=55 user=support
+2026-11-24 14:20:29.030 INFO  [703d1a9b] orders - order_created id=255 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 14:20:29.032 INFO  [703d1a9b] http - http_request method=POST path=/api/orders status=201 duration_ms=32 user=support
+2026-11-24 14:21:34.006 INFO  [0777f005] http - http_request method=GET path=/api/orders/239 status=200 duration_ms=6 user=priya
+2026-11-24 14:22:39.000 WARN  [0f398f62] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:22:38Z
+2026-11-24 14:22:39.003 WARN  [0f398f62] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:23:42.027 INFO  [b46c70ff] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=support
+2026-11-24 14:25:39.000 WARN  [489940ca] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:25:02Z
+2026-11-24 14:25:39.003 WARN  [489940ca] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:26:29.000 WARN  [30c7d571] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:26:21Z
+2026-11-24 14:26:29.003 WARN  [30c7d571] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:26:33.000 INFO  [73735864] auth - login_success user=priya
+2026-11-24 14:26:33.035 INFO  [73735864] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:27:30.037 INFO  [5d846072] orders - order_created id=256 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 14:27:30.039 INFO  [5d846072] http - http_request method=POST path=/api/orders status=201 duration_ms=39 user=support
+2026-11-24 14:28:40.000 INFO  [cdae5794] auth - login_success user=priya
+2026-11-24 14:28:40.035 INFO  [cdae5794] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:29:50.000 WARN  [2e31e4da] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:29:46Z
+2026-11-24 14:29:50.003 WARN  [2e31e4da] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:30:51.195 INFO  [b75d2629] orders - payment_success order_id=241 amount=450.00
+2026-11-24 14:30:51.197 INFO  [b75d2629] http - http_request method=POST path=/api/orders/241/pay status=200 duration_ms=197 user=priya
+2026-11-24 14:31:49.026 INFO  [e0c1b803] http - http_request method=GET path=/api/orders/127 status=200 duration_ms=26 user=priya
+2026-11-24 14:32:33.118 INFO  [24763f8f] orders - payment_success order_id=250 amount=450.00
+2026-11-24 14:32:33.120 INFO  [24763f8f] http - http_request method=POST path=/api/orders/250/pay status=200 duration_ms=120 user=support
+2026-11-24 14:33:13.000 WARN  [18184fcf] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:33:02Z
+2026-11-24 14:33:13.003 WARN  [18184fcf] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:33:17.000 INFO  [0ccdf4ca] auth - login_success user=priya
+2026-11-24 14:33:17.035 INFO  [0ccdf4ca] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:34:21.000 WARN  [17bb3f79] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:34:11Z
+2026-11-24 14:34:21.003 WARN  [17bb3f79] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:35:17.000 WARN  [30e869b7] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:34:41Z
+2026-11-24 14:35:17.003 WARN  [30e869b7] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:36:08.011 INFO  [995aabb9] http - http_request method=GET path=/api/orders/249 status=200 duration_ms=11 user=priya
+2026-11-24 14:37:18.000 WARN  [cb684f88] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:37:14Z
+2026-11-24 14:37:18.003 WARN  [cb684f88] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:38:07.000 INFO  [0eb230af] auth - login_success user=support
+2026-11-24 14:38:07.035 INFO  [0eb230af] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:39:04.394 INFO  [b6fec28d] orders - payment_success order_id=255 amount=450.00
+2026-11-24 14:39:04.396 INFO  [b6fec28d] http - http_request method=POST path=/api/orders/255/pay status=200 duration_ms=396 user=support
+2026-11-24 14:39:29.321 INFO  [68ebc2d7] orders - payment_success order_id=248 amount=450.00
+2026-11-24 14:39:29.323 INFO  [68ebc2d7] http - http_request method=POST path=/api/orders/248/pay status=200 duration_ms=323 user=priya
+2026-11-24 14:40:26.362 INFO  [b9dc5618] orders - payment_success order_id=251 amount=450.00
+2026-11-24 14:40:26.364 INFO  [b9dc5618] http - http_request method=POST path=/api/orders/251/pay status=200 duration_ms=364 user=priya
+2026-11-24 14:41:18.000 WARN  [14c98288] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:41:05Z
+2026-11-24 14:41:18.003 WARN  [14c98288] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:41:22.000 INFO  [fdf753b6] auth - login_success user=priya
+2026-11-24 14:41:22.035 INFO  [fdf753b6] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:42:22.044 INFO  [0e2fb975] http - http_request method=GET path=/api/orders status=200 duration_ms=44 user=priya
+2026-11-24 14:43:04.244 INFO  [a8cc5a9b] orders - payment_success order_id=245 amount=450.00
+2026-11-24 14:43:04.246 INFO  [a8cc5a9b] http - http_request method=POST path=/api/orders/245/pay status=200 duration_ms=246 user=priya
+2026-11-24 14:43:26.014 INFO  [1b885032] http - http_request method=GET path=/api/orders status=200 duration_ms=14 user=priya
+2026-11-24 14:44:09.279 INFO  [7c9f4436] orders - payment_success order_id=245 amount=450.00
+2026-11-24 14:44:09.281 INFO  [7c9f4436] http - http_request method=POST path=/api/orders/245/pay status=200 duration_ms=281 user=priya
+2026-11-24 14:45:07.000 WARN  [f1d5c891] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:44:33Z
+2026-11-24 14:45:07.003 WARN  [f1d5c891] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:45:33.000 WARN  [479f51f3] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:44:56Z
+2026-11-24 14:45:33.003 WARN  [479f51f3] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:45:37.000 INFO  [a541aed6] auth - login_success user=priya
+2026-11-24 14:45:37.035 INFO  [a541aed6] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:46:29.000 WARN  [734ce1e7] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:46:11Z
+2026-11-24 14:46:29.003 WARN  [734ce1e7] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:46:33.000 INFO  [e25fda31] auth - login_success user=priya
+2026-11-24 14:46:33.035 INFO  [e25fda31] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:47:17.000 WARN  [98577cfa] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:47:14Z
+2026-11-24 14:47:17.003 WARN  [98577cfa] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:47:21.000 INFO  [eb83460f] auth - login_success user=priya
+2026-11-24 14:47:21.035 INFO  [eb83460f] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:47:48.000 WARN  [a3319875] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:47:44Z
+2026-11-24 14:47:48.003 WARN  [a3319875] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:47:52.000 INFO  [b26433d2] auth - login_success user=priya
+2026-11-24 14:47:52.035 INFO  [b26433d2] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:48:31.025 INFO  [74042842] http - http_request method=GET path=/api/orders/33 status=200 duration_ms=25 user=priya
+2026-11-24 14:49:16.031 INFO  [0329f05a] orders - order_created id=257 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 14:49:16.033 INFO  [0329f05a] http - http_request method=POST path=/api/orders status=201 duration_ms=33 user=support
+2026-11-24 14:49:50.000 WARN  [3a09a04e] auth - login_failed user=priya reason=bad_credentials
+2026-11-24 14:49:50.040 WARN  [3a09a04e] http - http_request method=POST path=/api/auth/login status=401 duration_ms=40 user=null
+2026-11-24 14:50:52.000 WARN  [d5fda6dd] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:50:41Z
+2026-11-24 14:50:52.003 WARN  [d5fda6dd] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:50:56.000 INFO  [6a90647a] auth - login_success user=priya
+2026-11-24 14:50:56.035 INFO  [6a90647a] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:51:27.000 WARN  [3ff01cf9] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:51:10Z
+2026-11-24 14:51:27.003 WARN  [3ff01cf9] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:51:50.250 INFO  [03cf30db] orders - payment_success order_id=243 amount=450.00
+2026-11-24 14:51:50.252 INFO  [03cf30db] http - http_request method=POST path=/api/orders/243/pay status=200 duration_ms=252 user=support
+2026-11-24 14:53:00.000 WARN  [d0d092ee] auth - auth_failed reason=token_expired user=priya expired_at=2026-11-24T14:52:50Z
+2026-11-24 14:53:00.003 WARN  [d0d092ee] http - http_request method=GET path=/api/orders status=401 duration_ms=3 user=null
+2026-11-24 14:53:04.000 INFO  [f8a8b451] auth - login_success user=priya
+2026-11-24 14:53:04.035 INFO  [f8a8b451] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:53:20.027 INFO  [b4ed2892] orders - order_created id=258 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 14:53:20.029 INFO  [b4ed2892] http - http_request method=POST path=/api/orders status=201 duration_ms=29 user=support
+2026-11-24 14:54:28.008 INFO  [3392f92b] http - http_request method=GET path=/api/orders/191 status=200 duration_ms=8 user=support
+2026-11-24 14:55:11.036 INFO  [2ee0e483] http - http_request method=GET path=/api/orders status=200 duration_ms=36 user=priya
+2026-11-24 14:55:46.000 INFO  [38a858b2] auth - login_success user=support
+2026-11-24 14:55:46.035 INFO  [38a858b2] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:56:06.018 INFO  [c2c696c9] orders - order_created id=259 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 14:56:06.020 INFO  [c2c696c9] http - http_request method=POST path=/api/orders status=201 duration_ms=20 user=priya
+2026-11-24 14:56:40.000 INFO  [e64da233] auth - login_success user=support
+2026-11-24 14:56:40.035 INFO  [e64da233] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 14:57:23.315 INFO  [5e7357e2] orders - payment_success order_id=247 amount=450.00
+2026-11-24 14:57:23.317 INFO  [5e7357e2] http - http_request method=POST path=/api/orders/247/pay status=200 duration_ms=317 user=support
+2026-11-24 14:57:44.012 INFO  [6ce10e6e] http - http_request method=GET path=/api/orders/174 status=200 duration_ms=12 user=support
+2026-11-24 14:58:34.036 INFO  [7a2f5e18] orders - order_created id=260 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 14:58:34.038 INFO  [7a2f5e18] http - http_request method=POST path=/api/orders status=201 duration_ms=38 user=support
+2026-11-24 14:58:57.017 INFO  [2a44b187] orders - order_created id=261 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 14:58:57.019 INFO  [2a44b187] http - http_request method=POST path=/api/orders status=201 duration_ms=19 user=support
+2026-11-24 14:59:34.017 INFO  [81a98454] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=priya
+2026-11-24 14:59:55.010 INFO  [c44d5464] http - http_request method=GET path=/api/orders/152 status=200 duration_ms=10 user=priya
+2026-11-24 15:00:31.037 INFO  [fcc5eb63] http - http_request method=GET path=/api/orders status=200 duration_ms=37 user=priya
+2026-11-24 15:01:21.040 INFO  [66b09088] http - http_request method=GET path=/api/orders status=200 duration_ms=40 user=support
+2026-11-24 15:01:44.029 INFO  [5b6b0a48] http - http_request method=GET path=/api/orders/147 status=200 duration_ms=29 user=support
+2026-11-24 15:02:16.024 INFO  [6f974746] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 15:02:51.026 INFO  [cf8f8813] http - http_request method=GET path=/api/orders status=200 duration_ms=26 user=support
+2026-11-24 15:03:37.054 INFO  [13f21d4a] http - http_request method=GET path=/api/orders status=200 duration_ms=54 user=support
+2026-11-24 15:04:36.379 INFO  [7a5831c4] orders - payment_success order_id=256 amount=450.00
+2026-11-24 15:04:36.381 INFO  [7a5831c4] http - http_request method=POST path=/api/orders/256/pay status=200 duration_ms=381 user=priya
+2026-11-24 15:05:04.041 INFO  [57f4ea4d] http - http_request method=GET path=/api/orders status=200 duration_ms=41 user=priya
+2026-11-24 15:05:42.010 INFO  [0b9925d6] http - http_request method=GET path=/api/orders status=200 duration_ms=10 user=support
+2026-11-24 15:06:28.019 INFO  [6b6c4a0f] http - http_request method=GET path=/api/orders status=200 duration_ms=19 user=support
+2026-11-24 15:06:56.011 INFO  [11df06e1] http - http_request method=GET path=/api/orders/118 status=200 duration_ms=11 user=support
+2026-11-24 15:07:54.258 INFO  [1ae56587] orders - payment_success order_id=261 amount=450.00
+2026-11-24 15:07:54.260 INFO  [1ae56587] http - http_request method=POST path=/api/orders/261/pay status=200 duration_ms=260 user=support
+2026-11-24 15:08:25.050 INFO  [937a3716] http - http_request method=GET path=/api/orders status=200 duration_ms=50 user=support
+2026-11-24 15:09:30.004 WARN  [6cfcb92e] errors - api_error code=ORDER_NOT_FOUND message="Order 1004 does not exist"
+2026-11-24 15:09:30.006 WARN  [6cfcb92e] http - http_request method=GET path=/api/orders/1004 status=404 duration_ms=6 user=support
+2026-11-24 15:10:34.383 INFO  [11decf21] orders - payment_success order_id=247 amount=450.00
+2026-11-24 15:10:34.385 INFO  [11decf21] http - http_request method=POST path=/api/orders/247/pay status=200 duration_ms=385 user=priya
+2026-11-24 15:11:16.048 INFO  [43ec37d3] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=priya
+2026-11-24 15:12:07.056 INFO  [ff6e817d] http - http_request method=GET path=/api/orders status=200 duration_ms=56 user=support
+2026-11-24 15:12:57.245 INFO  [5ecc0602] orders - payment_success order_id=254 amount=450.00
+2026-11-24 15:12:57.247 INFO  [5ecc0602] http - http_request method=POST path=/api/orders/254/pay status=200 duration_ms=247 user=support
+2026-11-24 15:13:28.052 INFO  [c3afa2bd] http - http_request method=GET path=/api/orders status=200 duration_ms=52 user=priya
+2026-11-24 15:14:11.036 INFO  [564d8f2c] http - http_request method=GET path=/api/orders status=200 duration_ms=36 user=support
+2026-11-24 15:15:04.053 INFO  [10bec9d6] http - http_request method=GET path=/api/orders status=200 duration_ms=53 user=support
+2026-11-24 15:15:39.149 INFO  [ab4c9f70] orders - payment_success order_id=258 amount=450.00
+2026-11-24 15:15:39.151 INFO  [ab4c9f70] http - http_request method=POST path=/api/orders/258/pay status=200 duration_ms=151 user=priya
+2026-11-24 15:17:08.004 WARN  [00001237] errors - api_error code=ORDER_NOT_FOUND message="Order 969 does not exist"
+2026-11-24 15:17:08.006 WARN  [00001237] http - http_request method=GET path=/api/orders/969 status=404 duration_ms=6 user=priya
+2026-11-24 15:17:33.013 INFO  [dd2522ba] http - http_request method=GET path=/api/orders/86 status=200 duration_ms=13 user=support
+2026-11-24 15:18:28.052 INFO  [76e8c6b4] http - http_request method=GET path=/api/orders status=200 duration_ms=52 user=support
+2026-11-24 15:19:35.046 INFO  [30c15900] http - http_request method=GET path=/api/orders status=200 duration_ms=46 user=support
+2026-11-24 15:20:35.008 INFO  [16c119b2] http - http_request method=GET path=/api/orders/228 status=200 duration_ms=8 user=priya
+2026-11-24 15:21:40.015 INFO  [6074b52a] http - http_request method=GET path=/api/orders status=200 duration_ms=15 user=support
+2026-11-24 15:22:29.008 INFO  [1ae42203] http - http_request method=GET path=/api/orders/144 status=200 duration_ms=8 user=priya
+2026-11-24 15:23:14.009 INFO  [3179c6a6] http - http_request method=GET path=/api/orders/117 status=200 duration_ms=9 user=support
+2026-11-24 15:24:16.013 INFO  [1556438c] orders - order_created id=262 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 15:24:16.015 INFO  [1556438c] http - http_request method=POST path=/api/orders status=201 duration_ms=15 user=priya
+2026-11-24 15:25:16.043 INFO  [238d5894] orders - order_created id=263 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 15:25:16.045 INFO  [238d5894] http - http_request method=POST path=/api/orders status=201 duration_ms=45 user=priya
+2026-11-24 15:25:39.023 INFO  [69b885e5] http - http_request method=GET path=/api/orders status=200 duration_ms=23 user=priya
+2026-11-24 15:26:20.323 INFO  [f70ca27f] orders - payment_success order_id=258 amount=450.00
+2026-11-24 15:26:20.325 INFO  [f70ca27f] http - http_request method=POST path=/api/orders/258/pay status=200 duration_ms=325 user=priya
+2026-11-24 15:27:15.017 INFO  [cc259158] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=support
+2026-11-24 15:28:18.035 INFO  [bdfb60f6] http - http_request method=GET path=/api/orders status=200 duration_ms=35 user=priya
+2026-11-24 15:29:20.041 INFO  [2052fd51] http - http_request method=GET path=/api/orders status=200 duration_ms=41 user=support
+2026-11-24 15:29:51.020 INFO  [d6ca1e99] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=support
+2026-11-24 15:30:43.034 INFO  [7401ec7b] http - http_request method=GET path=/api/orders status=200 duration_ms=34 user=support
+2026-11-24 15:31:28.002 WARN  [3c07fb9e] errors - api_error code=VALIDATION_FAILED message="customerName, product, quantity (>=1) and amount (>0) are required"
+2026-11-24 15:31:28.004 WARN  [3c07fb9e] http - http_request method=POST path=/api/orders status=400 duration_ms=4 user=priya
+2026-11-24 15:32:29.000 INFO  [db1c17b2] auth - login_success user=priya
+2026-11-24 15:32:29.035 INFO  [db1c17b2] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 15:33:28.021 INFO  [7e09a180] orders - order_created id=265 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 15:33:28.023 INFO  [7e09a180] http - http_request method=POST path=/api/orders status=201 duration_ms=23 user=priya
+2026-11-24 15:33:55.010 INFO  [7df1c7df] http - http_request method=GET path=/api/orders status=200 duration_ms=10 user=support
+2026-11-24 15:34:33.049 INFO  [d202b390] http - http_request method=GET path=/api/orders status=200 duration_ms=49 user=support
+2026-11-24 15:35:03.040 INFO  [8637435c] http - http_request method=GET path=/api/orders status=200 duration_ms=40 user=support
+2026-11-24 15:36:07.265 INFO  [9c934586] orders - payment_success order_id=263 amount=450.00
+2026-11-24 15:36:07.267 INFO  [9c934586] http - http_request method=POST path=/api/orders/263/pay status=200 duration_ms=267 user=support
+2026-11-24 15:36:10.028 ERROR [ed3092f5] errors - unhandled_exception type=DataAccessResourceFailureException message="Could not get JDBC connection: connection pool exhausted (HikariPool-1, active=10, waiting=25)"
+org.springframework.dao.DataAccessResourceFailureException: Could not get JDBC connection: connection pool exhausted (HikariPool-1, active=10, waiting=25)
+	at com.supportlab.orders.web.OrderController.get(OrderController.java:52)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at com.supportlab.orders.web.AuthFilter.doFilterInternal(AuthFilter.java:51)
+	at com.supportlab.orders.web.RequestIdFilter.doFilterInternal(RequestIdFilter.java:43)
+2026-11-24 15:36:10.030 ERROR [ed3092f5] http - http_request method=GET path=/api/orders/76 status=500 duration_ms=30004 user=support
+2026-11-24 15:36:44.032 INFO  [949d5abd] orders - order_created id=266 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 15:36:44.034 INFO  [949d5abd] http - http_request method=POST path=/api/orders status=201 duration_ms=34 user=support
+2026-11-24 15:37:48.024 INFO  [2f0d9eef] orders - order_created id=267 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 15:37:48.026 INFO  [2f0d9eef] http - http_request method=POST path=/api/orders status=201 duration_ms=26 user=support
+2026-11-24 15:38:58.020 INFO  [277592f5] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=support
+2026-11-24 15:39:07.019 ERROR [52a9170b] errors - unhandled_exception type=DataAccessResourceFailureException message="Could not get JDBC connection: connection pool exhausted (HikariPool-1, active=10, waiting=25)"
+org.springframework.dao.DataAccessResourceFailureException: Could not get JDBC connection: connection pool exhausted (HikariPool-1, active=10, waiting=25)
+	at com.supportlab.orders.web.OrderController.get(OrderController.java:52)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at com.supportlab.orders.web.AuthFilter.doFilterInternal(AuthFilter.java:51)
+	at com.supportlab.orders.web.RequestIdFilter.doFilterInternal(RequestIdFilter.java:43)
+2026-11-24 15:39:07.021 ERROR [52a9170b] http - http_request method=GET path=/api/orders/241 status=500 duration_ms=30004 user=priya
+2026-11-24 15:39:50.000 WARN  [73d87881] auth - login_failed user=priya reason=bad_credentials
+2026-11-24 15:39:50.040 WARN  [73d87881] http - http_request method=POST path=/api/auth/login status=401 duration_ms=40 user=null
+2026-11-24 15:40:35.000 INFO  [915f23ca] auth - login_success user=support
+2026-11-24 15:40:35.035 INFO  [915f23ca] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 15:41:05.028 INFO  [9a6b12cb] http - http_request method=GET path=/api/orders status=200 duration_ms=28 user=support
+2026-11-24 15:41:56.021 INFO  [766e8774] http - http_request method=GET path=/api/orders status=200 duration_ms=21 user=priya
+2026-11-24 15:42:34.152 INFO  [2ea236e5] orders - payment_success order_id=257 amount=450.00
+2026-11-24 15:42:34.154 INFO  [2ea236e5] http - http_request method=POST path=/api/orders/257/pay status=200 duration_ms=154 user=support
+2026-11-24 15:43:32.011 INFO  [dd9d4b75] http - http_request method=GET path=/api/orders status=200 duration_ms=11 user=priya
+2026-11-24 15:44:25.173 INFO  [723a6e20] orders - payment_success order_id=263 amount=450.00
+2026-11-24 15:44:25.175 INFO  [723a6e20] http - http_request method=POST path=/api/orders/263/pay status=200 duration_ms=175 user=priya
+2026-11-24 15:46:21.050 INFO  [808bd5b4] http - http_request method=GET path=/api/orders status=200 duration_ms=50 user=support
+2026-11-24 15:47:03.029 INFO  [1f7ea50f] orders - order_created id=268 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 15:47:03.031 INFO  [1f7ea50f] http - http_request method=POST path=/api/orders status=201 duration_ms=31 user=support
+2026-11-24 15:47:29.048 INFO  [564c20f7] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=priya
+2026-11-24 15:48:34.014 INFO  [a91b78b1] http - http_request method=GET path=/api/orders status=200 duration_ms=14 user=support
+2026-11-24 15:48:54.372 INFO  [fea62fa4] orders - payment_success order_id=256 amount=450.00
+2026-11-24 15:48:54.374 INFO  [fea62fa4] http - http_request method=POST path=/api/orders/256/pay status=200 duration_ms=374 user=priya
+2026-11-24 15:49:39.058 INFO  [1800af8c] http - http_request method=GET path=/api/orders status=200 duration_ms=58 user=support
+2026-11-24 15:50:16.036 INFO  [adea3ed9] http - http_request method=GET path=/api/orders status=200 duration_ms=36 user=support
+2026-11-24 15:51:20.030 INFO  [4ea58332] http - http_request method=GET path=/api/orders status=200 duration_ms=30 user=priya
+2026-11-24 15:51:58.043 INFO  [3ae861c7] http - http_request method=GET path=/api/orders status=200 duration_ms=43 user=priya
+2026-11-24 15:52:56.040 INFO  [ad8ceded] orders - order_created id=269 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 15:52:56.042 INFO  [ad8ceded] http - http_request method=POST path=/api/orders status=201 duration_ms=42 user=priya
+2026-11-24 15:53:47.019 INFO  [8670dc51] http - http_request method=GET path=/api/orders status=200 duration_ms=19 user=priya
+2026-11-24 15:54:41.311 INFO  [2961d858] orders - payment_success order_id=267 amount=450.00
+2026-11-24 15:54:41.313 INFO  [2961d858] http - http_request method=POST path=/api/orders/267/pay status=200 duration_ms=313 user=priya
+2026-11-24 15:55:38.029 INFO  [5111cc18] http - http_request method=GET path=/api/orders status=200 duration_ms=29 user=support
+2026-11-24 15:56:51.131 INFO  [fd3f6849] orders - payment_success order_id=254 amount=450.00
+2026-11-24 15:56:51.133 INFO  [fd3f6849] http - http_request method=POST path=/api/orders/254/pay status=200 duration_ms=133 user=priya
+2026-11-24 15:57:14.022 INFO  [338188b5] http - http_request method=GET path=/api/orders/255 status=200 duration_ms=22 user=priya
+2026-11-24 15:58:23.021 INFO  [548775ba] http - http_request method=GET path=/api/orders/224 status=200 duration_ms=21 user=priya
+2026-11-24 15:59:29.030 INFO  [e73b9999] http - http_request method=GET path=/api/orders status=200 duration_ms=30 user=priya
+2026-11-24 15:59:51.021 INFO  [9bb5a9e4] http - http_request method=GET path=/api/orders/6 status=200 duration_ms=21 user=priya
+2026-11-24 16:00:25.040 INFO  [32c24751] http - http_request method=GET path=/api/orders status=200 duration_ms=40 user=support
+2026-11-24 16:01:10.367 INFO  [2589f503] orders - payment_success order_id=267 amount=450.00
+2026-11-24 16:01:10.369 INFO  [2589f503] http - http_request method=POST path=/api/orders/267/pay status=200 duration_ms=369 user=support
+2026-11-24 16:01:55.389 INFO  [24920650] orders - payment_success order_id=264 amount=450.00
+2026-11-24 16:01:55.391 INFO  [24920650] http - http_request method=POST path=/api/orders/264/pay status=200 duration_ms=391 user=priya
+2026-11-24 16:03:02.028 INFO  [213f19ac] http - http_request method=GET path=/api/orders status=200 duration_ms=28 user=support
+2026-11-24 16:03:45.174 INFO  [de0ebc9c] orders - payment_success order_id=259 amount=450.00
+2026-11-24 16:03:45.176 INFO  [de0ebc9c] http - http_request method=POST path=/api/orders/259/pay status=200 duration_ms=176 user=support
+2026-11-24 16:04:46.029 INFO  [482cdf87] orders - order_created id=270 amount=5400.00 product="Pressure Sensor PS-200"
+2026-11-24 16:04:46.031 INFO  [482cdf87] http - http_request method=POST path=/api/orders status=201 duration_ms=31 user=priya
+2026-11-24 16:05:24.006 INFO  [7ee26669] http - http_request method=GET path=/api/orders/97 status=200 duration_ms=6 user=support
+2026-11-24 16:06:24.048 INFO  [00e5a9a3] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=support
+2026-11-24 16:07:24.022 INFO  [26cc58e5] orders - order_created id=271 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 16:07:24.024 INFO  [26cc58e5] http - http_request method=POST path=/api/orders status=201 duration_ms=24 user=support
+2026-11-24 16:08:29.000 INFO  [0344a524] auth - login_success user=support
+2026-11-24 16:08:29.035 INFO  [0344a524] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 16:09:14.020 INFO  [25ce095d] http - http_request method=GET path=/api/orders/16 status=200 duration_ms=20 user=support
+2026-11-24 16:10:23.219 INFO  [c3afdf1d] orders - payment_success order_id=260 amount=450.00
+2026-11-24 16:10:23.221 INFO  [c3afdf1d] http - http_request method=POST path=/api/orders/260/pay status=200 duration_ms=221 user=priya
+2026-11-24 16:11:09.041 INFO  [14f5763e] http - http_request method=GET path=/api/orders status=200 duration_ms=41 user=support
+2026-11-24 16:12:17.012 INFO  [3bf4b0f3] http - http_request method=GET path=/api/orders status=200 duration_ms=12 user=support
+2026-11-24 16:12:47.149 INFO  [73f41955] orders - payment_success order_id=269 amount=450.00
+2026-11-24 16:12:47.151 INFO  [73f41955] http - http_request method=POST path=/api/orders/269/pay status=200 duration_ms=151 user=priya
+2026-11-24 16:13:48.020 INFO  [110e89b9] orders - order_created id=272 amount=3100.00 product="Pressure Sensor PS-200"
+2026-11-24 16:13:48.022 INFO  [110e89b9] http - http_request method=POST path=/api/orders status=201 duration_ms=22 user=support
+2026-11-24 16:14:30.025 INFO  [b85b1430] http - http_request method=GET path=/api/orders status=200 duration_ms=25 user=priya
+2026-11-24 16:15:30.296 INFO  [3428ebc8] orders - payment_success order_id=259 amount=450.00
+2026-11-24 16:15:30.298 INFO  [3428ebc8] http - http_request method=POST path=/api/orders/259/pay status=200 duration_ms=298 user=support
+2026-11-24 16:16:02.002 WARN  [1cb5e423] errors - api_error code=VALIDATION_FAILED message="customerName, product, quantity (>=1) and amount (>0) are required"
+2026-11-24 16:16:02.004 WARN  [1cb5e423] http - http_request method=POST path=/api/orders status=400 duration_ms=4 user=priya
+2026-11-24 16:16:47.047 INFO  [48d2e99d] http - http_request method=GET path=/api/orders status=200 duration_ms=47 user=support
+2026-11-24 16:17:22.018 INFO  [76cf1415] http - http_request method=GET path=/api/orders status=200 duration_ms=18 user=support
+2026-11-24 16:18:19.060 INFO  [58dd071b] http - http_request method=GET path=/api/orders status=200 duration_ms=60 user=support
+2026-11-24 16:19:08.024 INFO  [c50e4cbf] http - http_request method=GET path=/api/orders status=200 duration_ms=24 user=priya
+2026-11-24 16:19:59.032 INFO  [d3935e7c] http - http_request method=GET path=/api/orders status=200 duration_ms=32 user=support
+2026-11-24 16:21:02.033 INFO  [eac87c39] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=support
+2026-11-24 16:22:07.023 INFO  [6200fb8e] http - http_request method=GET path=/api/orders status=200 duration_ms=23 user=priya
+2026-11-24 16:22:32.032 INFO  [30ebf06d] http - http_request method=GET path=/api/orders status=200 duration_ms=32 user=support
+2026-11-24 16:23:41.017 INFO  [a13e7954] http - http_request method=GET path=/api/orders/59 status=200 duration_ms=17 user=priya
+2026-11-24 16:24:22.042 INFO  [771e228b] orders - order_created id=274 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 16:24:22.044 INFO  [771e228b] http - http_request method=POST path=/api/orders status=201 duration_ms=44 user=priya
+2026-11-24 16:25:04.037 INFO  [c45c572c] http - http_request method=GET path=/api/orders status=200 duration_ms=37 user=support
+2026-11-24 16:25:42.010 INFO  [e0152dbb] http - http_request method=GET path=/api/orders status=200 duration_ms=10 user=priya
+2026-11-24 16:26:19.017 INFO  [a6887f10] http - http_request method=GET path=/api/orders status=200 duration_ms=17 user=support
+2026-11-24 16:26:54.025 INFO  [3440d22e] http - http_request method=GET path=/api/orders status=200 duration_ms=25 user=support
+2026-11-24 16:27:48.030 INFO  [44b1fba6] http - http_request method=GET path=/api/orders/240 status=200 duration_ms=30 user=support
+2026-11-24 16:28:23.021 INFO  [3373ab7b] http - http_request method=GET path=/api/orders status=200 duration_ms=21 user=support
+2026-11-24 16:29:29.045 INFO  [e6531029] http - http_request method=GET path=/api/orders status=200 duration_ms=45 user=priya
+2026-11-24 16:30:02.000 WARN  [d448818e] auth - login_failed user=priya reason=bad_credentials
+2026-11-24 16:30:02.040 WARN  [d448818e] http - http_request method=POST path=/api/auth/login status=401 duration_ms=40 user=null
+2026-11-24 16:30:54.036 INFO  [05386eea] http - http_request method=GET path=/api/orders status=200 duration_ms=36 user=support
+2026-11-24 16:31:57.000 INFO  [1fa42166] auth - login_success user=support
+2026-11-24 16:31:57.035 INFO  [1fa42166] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 16:32:33.017 INFO  [7b47ad58] http - http_request method=GET path=/api/orders/189 status=200 duration_ms=17 user=priya
+2026-11-24 16:33:31.056 INFO  [939630ff] http - http_request method=GET path=/api/orders status=200 duration_ms=56 user=support
+2026-11-24 16:33:58.029 INFO  [67720701] http - http_request method=GET path=/api/orders/139 status=200 duration_ms=29 user=support
+2026-11-24 16:34:42.025 INFO  [0cee7f78] orders - order_created id=275 amount=499.00 product="Pressure Sensor PS-200"
+2026-11-24 16:34:42.027 INFO  [0cee7f78] http - http_request method=POST path=/api/orders status=201 duration_ms=27 user=support
+2026-11-24 16:35:47.034 INFO  [d475d91e] orders - order_created id=276 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 16:35:47.036 INFO  [d475d91e] http - http_request method=POST path=/api/orders status=201 duration_ms=36 user=support
+2026-11-24 16:36:13.029 INFO  [c8a925a6] http - http_request method=GET path=/api/orders/186 status=200 duration_ms=29 user=support
+2026-11-24 16:36:52.027 INFO  [2110f5e8] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=support
+2026-11-24 16:37:17.060 INFO  [097f45f2] http - http_request method=GET path=/api/orders status=200 duration_ms=60 user=support
+2026-11-24 16:38:22.033 INFO  [93b50a9e] http - http_request method=GET path=/api/orders status=200 duration_ms=33 user=priya
+2026-11-24 16:39:11.000 INFO  [216d5606] auth - login_success user=support
+2026-11-24 16:39:11.035 INFO  [216d5606] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 16:39:42.059 INFO  [0d1e6b44] http - http_request method=GET path=/api/orders status=200 duration_ms=59 user=support
+2026-11-24 16:40:44.354 INFO  [0df45ab7] orders - payment_success order_id=261 amount=450.00
+2026-11-24 16:40:44.356 INFO  [0df45ab7] http - http_request method=POST path=/api/orders/261/pay status=200 duration_ms=356 user=priya
+2026-11-24 16:41:19.048 INFO  [0adc454c] http - http_request method=GET path=/api/orders status=200 duration_ms=48 user=priya
+2026-11-24 16:41:45.025 INFO  [3a7b6886] http - http_request method=GET path=/api/orders status=200 duration_ms=25 user=support
+2026-11-24 16:42:43.032 INFO  [82abb263] orders - order_created id=277 amount=120.00 product="Pressure Sensor PS-200"
+2026-11-24 16:42:43.034 INFO  [82abb263] http - http_request method=POST path=/api/orders status=201 duration_ms=34 user=support
+2026-11-24 16:43:13.027 INFO  [8491c971] http - http_request method=GET path=/api/orders status=200 duration_ms=27 user=priya
+2026-11-24 16:43:42.043 INFO  [be9fe367] orders - order_created id=278 amount=900.00 product="Pressure Sensor PS-200"
+2026-11-24 16:43:42.045 INFO  [be9fe367] http - http_request method=POST path=/api/orders status=201 duration_ms=45 user=priya
+2026-11-24 16:44:13.018 INFO  [ae6c485c] http - http_request method=GET path=/api/orders/267 status=200 duration_ms=18 user=support
+2026-11-24 16:45:15.000 INFO  [7eefd99c] auth - login_success user=priya
+2026-11-24 16:45:15.035 INFO  [7eefd99c] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 16:45:42.000 INFO  [83910663] auth - login_success user=priya
+2026-11-24 16:45:42.035 INFO  [83910663] http - http_request method=POST path=/api/auth/login status=200 duration_ms=35 user=null
+2026-11-24 16:47:42.028 INFO  [9af2f195] http - http_request method=GET path=/api/orders status=200 duration_ms=28 user=support
+2026-11-24 16:48:15.036 INFO  [554b2282] orders - order_created id=279 amount=450.00 product="Pressure Sensor PS-200"
+2026-11-24 16:48:15.038 INFO  [554b2282] http - http_request method=POST path=/api/orders status=201 duration_ms=38 user=priya
+2026-11-24 16:49:00.013 INFO  [b76cf2b8] http - http_request method=GET path=/api/orders status=200 duration_ms=13 user=support
+2026-11-24 16:49:42.029 INFO  [86925ca0] http - http_request method=GET path=/api/orders status=200 duration_ms=29 user=priya
+2026-11-24 16:50:46.021 INFO  [555e9dcd] http - http_request method=GET path=/api/orders/106 status=200 duration_ms=21 user=priya
+2026-11-24 16:51:55.004 WARN  [f481c53a] errors - api_error code=ORDER_NOT_FOUND message="Order 997 does not exist"
+2026-11-24 16:51:55.006 WARN  [f481c53a] http - http_request method=GET path=/api/orders/997 status=404 duration_ms=6 user=support
+2026-11-24 16:52:59.018 INFO  [cc37791d] http - http_request method=GET path=/api/orders status=200 duration_ms=18 user=priya
+2026-11-24 16:54:08.010 INFO  [3ac1af08] http - http_request method=GET path=/api/orders/128 status=200 duration_ms=10 user=support
+2026-11-24 16:54:50.020 INFO  [e3cc1eca] http - http_request method=GET path=/api/orders status=200 duration_ms=20 user=priya
+2026-11-24 16:55:50.051 INFO  [c753e64d] http - http_request method=GET path=/api/orders status=200 duration_ms=51 user=priya
+2026-11-24 16:56:55.013 INFO  [270220d9] orders - order_created id=280 amount=640.00 product="Pressure Sensor PS-200"
+2026-11-24 16:56:55.015 INFO  [270220d9] http - http_request method=POST path=/api/orders status=201 duration_ms=15 user=priya
+2026-11-24 16:57:47.049 INFO  [cb78dc0c] http - http_request method=GET path=/api/orders status=200 duration_ms=49 user=priya
+2026-11-24 16:58:29.053 INFO  [aaaa15bd] http - http_request method=GET path=/api/orders status=200 duration_ms=53 user=priya
+2026-11-24 16:58:58.060 INFO  [335ce048] http - http_request method=GET path=/api/orders status=200 duration_ms=60 user=support
+2026-11-24 16:59:25.197 INFO  [c8b58d67] orders - payment_success order_id=270 amount=450.00
+2026-11-24 16:59:25.199 INFO  [c8b58d67] http - http_request method=POST path=/api/orders/270/pay status=200 duration_ms=199 user=priya
+2026-11-24 17:00:23.223 INFO  [47feaa4c] orders - payment_success order_id=277 amount=450.00
+2026-11-24 17:00:23.225 INFO  [47feaa4c] http - http_request method=POST path=/api/orders/277/pay status=200 duration_ms=225 user=priya
