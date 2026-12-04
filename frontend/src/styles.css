@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6f8; color: #1f2328; }
+.app { max-width: 1000px; margin: 0 auto; padding: 20px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 1.4rem; }
+.card { background: #fff; border: 1px solid #d8dee4; border-radius: 8px; padding: 16px; margin: 12px 0; }
+.login { max-width: 340px; display: flex; flex-direction: column; gap: 10px; }
+.login label { display: flex; flex-direction: column; font-size: .9rem; gap: 4px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+.row input { flex: 1; min-width: 110px; }
+input, select { padding: 7px 9px; border: 1px solid #c9d1d9; border-radius: 6px; font-size: .95rem; }
+button { padding: 7px 14px; border: 0; border-radius: 6px; background: #1f6feb; color: #fff; cursor: pointer; }
+button.link { background: none; color: #1f6feb; padding: 0 4px; }
+.toolbar { display: flex; gap: 12px; align-items: center; margin: 8px 0; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #eaeef2; font-size: .9rem; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: .75rem; background: #eaeef2; }
+.badge.PAID, .badge.DELIVERED { background: #dafbe1; }
+.badge.SHIPPED { background: #ddf4ff; }
+.badge.PENDING { background: #fff8c5; }
+.badge.PAYMENT_FAILED, .badge.CANCELLED { background: #ffebe9; }
+.error { background: #ffebe9; border: 1px solid #ff8182; padding: 10px; border-radius: 6px; margin: 8px 0; width: 100%; }
+.reqid { margin-top: 4px; font-size: .85rem; }
+.notice { background: #fff8c5; border: 1px solid #d4a72c; padding: 10px; border-radius: 6px; }
+.hint { font-size: .8rem; color: #57606a; }
+.loading { color: #57606a; }
