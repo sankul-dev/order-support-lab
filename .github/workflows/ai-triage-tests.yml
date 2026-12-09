@@ -1,0 +1,20 @@
+# Free on public repos. No API key needed: tests mock all HTTP.
+name: ai-triage-tests
+on:
+  push:
+    paths: ["ai-triage/**", ".github/workflows/ai-triage-tests.yml"]
+  pull_request:
+    paths: ["ai-triage/**"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ai-triage
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pydantic pytest
+      - run: python -m pytest tests -q

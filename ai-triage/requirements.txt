@@ -1,0 +1,6 @@
+# Everything here is free and open source. No paid API is used.
+pydantic>=2
+pytest
+scikit-learn        # optional, Isolation Forest comparison
+# For --llm: install Ollama (free, local) from https://ollama.com, then `ollama pull qwen2.5:7b`.
+# Optional free cloud tiers: Groq (GROQ_API_KEY) or Gemini AI Studio (GEMINI_API_KEY).
